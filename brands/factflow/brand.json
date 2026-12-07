@@ -1,7 +1,7 @@
 {
   "name": "FactFlow",
   "voice": {"engine": "kokoro", "voice": "af_heart", "base_speed": 0.97},
-  "pronunciation": {"Hanuman": "Hunnoomaan", "Ayodhya": "Uh-yode-yaa", "Sita": "See-taa", "\\bRam\\b": "Raam", "tapas": "tuppus", "malai": "muh-lie", "Fibonacci": "Fibo-nah-chee"},
+  "pronunciation": {"Hanuman": "Hunnoomaan", "Ayodhya": "Uh-yode-yaa", "Sita": "See-taa", "\\bRam\\b": "Raam", "tapas": "tuppus", "malai": "muh-lie", "Fibonacci": "Fibo-nah-chee", "\\blakh\\b": "laakh"},
   "colors": {"bg_top": [14, 16, 40], "bg_bottom": [4, 4, 12], "white": [255, 252, 245], "gold": [255, 196, 80], "teal": [46, 196, 182]},
   "loudness_lufs": -14, "timezone": "Asia/Kolkata"
 }

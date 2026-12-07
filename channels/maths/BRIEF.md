@@ -20,6 +20,7 @@ Numeric params interpolate from→to; text params switch halfway.
 | `slices` | n, m 0 circle→1 rectangle, R(≤270 if rectangle), rot, radius 0–1, squares 0–1, labels 0–1 |
 | `curve` | fn exp2/linear/quad/sqrt, prog 0–1, xmax, ymax, label_x, label_y, color |
 | `grid` | total, shown, cols, size, color, highlight "a-b" |
+| `scale` | folds (h = unit·2^folds) or sheets (additive), unit mm (0.1), view_min mm (1.2), refs notebook,person,burj,everest,space,moon, readout 0/1 — auto-zooms |
 | `typed` | text ('\|' newline), prog 0–1, size, color, gold_words "34,55" |
 
 Upload text (ALWAYS fill): `youtube {title (≤70 chars, hook number + #shorts), description (2–4 lines: hook, payoff, formula/fact, real-life link), hashtags (5–7), title_hi, title_mr}`, `pinned_comment` (a question that invites replies), `sources`. Subscribe + collab footer is added automatically. Also: `thumbnail {at, line1, line2}`.

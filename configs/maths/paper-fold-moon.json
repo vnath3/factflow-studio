@@ -1,0 +1,405 @@
+{
+ "channel": "maths",
+ "slug": "paper-fold-moon",
+ "name": "Fold_Paper_42_Times_Reach_The_Moon",
+ "lines": [
+  {
+   "text": "Last Short, I asked you this. Here's the answer.",
+   "caption": [
+    "Last Short I asked you this.",
+    "Here's the answer."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "folds": 42
+    },
+    "big": "42 FOLDS",
+    "big_color": "gold",
+    "label": "one sheet of paper"
+   }
+  },
+  {
+   "text": "Fold paper forty-two times, and it reaches the Moon.",
+   "caption": [
+    "Fold paper 42 times…",
+    "it reaches the Moon."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "folds": 42
+    },
+    "continue": true,
+    "big": "= THE MOON",
+    "big_color": "gold",
+    "label": "4.4 lakh km tall",
+    "fx": [
+     {
+      "type": "boom",
+      "at": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "text": "But one sheet is only 0.1 millimetres thick.",
+   "caption": [
+    "But one sheet is",
+    "just 0.1 mm thick."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "folds": 0,
+     "view_min": 1.2,
+     "refs": "notebook"
+    },
+    "big": "0.1 mm",
+    "label": "one sheet"
+   }
+  },
+  {
+   "text": "Your gut says forty-two layers: just 4.2 millimetres.",
+   "caption": [
+    "Your gut says 42 layers:",
+    "just 4.2 mm."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "sheets": 1,
+     "view_min": 20,
+     "refs": "notebook"
+    },
+    "to": {
+     "sheets": 42
+    },
+    "dur": 0.6,
+    "ease": "out",
+    "big": "4.2 mm",
+    "label": "if folds just added",
+    "fx": [
+     {
+      "type": "tick",
+      "at": 2.2
+     }
+    ]
+   }
+  },
+  {
+   "text": "But folding doesn't add. Each fold doubles it.",
+   "caption": [
+    "But folding doesn't add.",
+    "Each fold doubles it."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "folds": 0,
+     "view_min": 1.2,
+     "refs": "notebook"
+    },
+    "to": {
+     "folds": 3
+    },
+    "dur": 0.9,
+    "big": "× 2",
+    "big_color": "gold",
+    "label": "every single fold",
+    "fx": [
+     {
+      "type": "pop",
+      "at": 0.9,
+      "n": 3,
+      "span": 2.2
+     }
+    ]
+   }
+  },
+  {
+   "text": "Seven folds: as thick as a notebook.",
+   "caption": [
+    "7 folds:",
+    "as thick as a notebook."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "folds": 3,
+     "view_min": 1.2,
+     "refs": "notebook,person"
+    },
+    "to": {
+     "folds": 7
+    },
+    "dur": 0.3,
+    "ease": "out",
+    "big": "{folds:.0f} folds",
+    "label": "notebook",
+    "fx": [
+     {
+      "type": "pop",
+      "n": 4,
+      "span": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "text": "Twenty-three folds: one kilometre. Taller than Burj Khalifa.",
+   "caption": [
+    "23 folds: 1 km.",
+    "Taller than Burj Khalifa."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "folds": 7,
+     "view_min": 1.2
+    },
+    "to": {
+     "folds": 23
+    },
+    "dur": 0.25,
+    "ease": "out",
+    "continue": true,
+    "big": "{folds:.0f} folds",
+    "label": "skyscraper",
+    "fx": [
+     {
+      "type": "riser",
+      "span": 0.9
+     },
+     {
+      "type": "chime",
+      "at": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "text": "Twenty-seven: thirteen kilometres. Higher than Everest.",
+   "caption": [
+    "27 folds: 13 km.",
+    "Higher than Everest."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "folds": 23,
+     "view_min": 1.2
+    },
+    "to": {
+     "folds": 27
+    },
+    "dur": 0.2,
+    "ease": "out",
+    "continue": true,
+    "big": "{folds:.0f} folds",
+    "label": "mountain",
+    "fx": [
+     {
+      "type": "pop",
+      "n": 4,
+      "span": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "text": "Forty-two folds: 4.4 lakh kilometres. The Moon is 3.84 lakh.",
+   "caption": [
+    "42 folds: 4.4 lakh km.",
+    "Moon: 3.84 lakh km."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "folds": 27,
+     "view_min": 1.2
+    },
+    "to": {
+     "folds": 42
+    },
+    "dur": 0.3,
+    "ease": "out",
+    "continue": true,
+    "big": "{folds:.0f} folds",
+    "big_color": "gold",
+    "label": "we passed the Moon",
+    "fx": [
+     {
+      "type": "riser",
+      "span": 1.2
+     },
+     {
+      "type": "boom",
+      "at": 1.3
+     }
+    ]
+   }
+  },
+  {
+   "text": "Why? Two, doubled forty-two times, is 4.4 trillion layers.",
+   "caption": [
+    "Why? 2 doubled 42 times",
+    "= 4.4 trillion layers."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "typed",
+    "from": {
+     "text": "2⁴² = 4.4 trillion|× 0.1 mm|= 4.4 lakh km",
+     "prog": 0,
+     "size": 92,
+     "color": "white",
+     "gold_words": "trillion,lakh"
+    },
+    "to": {
+     "prog": 1
+    },
+    "dur": 0.85,
+    "big": "2⁴²",
+    "big_color": "gold",
+    "label": "doubling, not adding"
+   }
+  },
+  {
+   "text": "Honest twist: the real-life record is just twelve folds.",
+   "caption": [
+    "Honest twist: the real record",
+    "is just 12 folds."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "folds": 12,
+     "view_min": 2000,
+     "refs": "notebook,person"
+    },
+    "big": "12",
+    "big_color": "gold",
+    "label": "world record: 41 cm, knee-high",
+    "fx": [
+     {
+      "type": "bell"
+     }
+    ]
+   }
+  },
+  {
+   "text": "Britney Gallivan, 2002, using 1.2 kilometres of toilet paper.",
+   "caption": [
+    "Britney Gallivan, 2002 —",
+    "1.2 km of toilet paper."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "folds": 12,
+     "view_min": 2000,
+     "refs": "notebook,person"
+    },
+    "continue": true,
+    "big": "2002",
+    "label": "Britney Gallivan, USA"
+   }
+  },
+  {
+   "text": "So it's not about paper. It's about doubling.",
+   "caption": [
+    "It's not about paper.",
+    "It's about doubling."
+   ],
+   "speed": 1.0,
+   "gap": 0.3,
+   "scene": {
+    "block": "curve",
+    "from": {
+     "fn": "exp2",
+     "prog": 0,
+     "xmax": 42,
+     "label_x": "folds",
+     "label_y": "",
+     "color": "gold"
+    },
+    "to": {
+     "prog": 1
+    },
+    "dur": 0.85,
+    "big": "2ⁿ",
+    "big_color": "gold",
+    "label": "like viruses and savings"
+   }
+  },
+  {
+   "text": "Send this to the friend who said forty-two folds is nothing.",
+   "caption": [
+    "Send this to the friend",
+    "who said 42 folds is nothing."
+   ],
+   "speed": 1.0,
+   "gap": 0.5,
+   "scene": {
+    "block": "scale",
+    "from": {
+     "folds": 42
+    },
+    "big": "42 FOLDS",
+    "big_color": "gold",
+    "label": "= past the Moon"
+   }
+  }
+ ],
+ "thumbnail": {
+  "at": 32.0,
+  "line1": "FOLD IT 42×",
+  "line2": "= MOON?"
+ },
+ "youtube": {
+  "title": "Fold paper 42 times and it reaches the Moon 🌕 #shorts",
+  "description": "A sheet of paper is 0.1 mm thick. Fold it 42 times and it's 4.4 lakh km tall — past the Moon (3.84 lakh km).\nThe trick: folding doesn't add, it doubles. 2⁴² × 0.1 mm ≈ 4.4 lakh km.\nIn real life the record is 12 folds (Britney Gallivan, 2002) — the maths is about doubling, not paper.",
+  "hashtags": [
+   "#maths",
+   "#exponential",
+   "#doubling",
+   "#paperfolding",
+   "#moon",
+   "#mathsfacts",
+   "#shorts"
+  ],
+  "title_hi": "कागज़ 42 बार मोड़ो, चाँद तक पहुँच जाएगा 🌕 #shorts",
+  "title_mr": "कागद 42 वेळा दुमडा, चंद्रापर्यंत पोहोचेल 🌕 #shorts"
+ },
+ "pinned_comment": "If 42 folds reach the Moon, what would 50 folds reach? Guess before you calculate 👇",
+ "sources": [
+  "Guinness World Records — Most times to fold a piece of paper: 12, Britney Gallivan, 27 Jan 2002 (guinnessworldrecords.com/world-records/494571)",
+  "NASA — average Earth–Moon distance 384,400 km",
+  "Mount Everest 8,848.86 m (Nepal–China joint survey, 2020); Burj Khalifa 828 m",
+  "Arithmetic: 2^42 = 4,398,046,511,104; × 0.1 mm = 439,805 km"
+ ]
+}

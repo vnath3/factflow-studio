@@ -1,4 +1,5 @@
 # Lessons (living list — add one line per review, newest on top)
+- 2026-12-07 Paper-fold: log-scale growth needs an auto-zoom (`scale` block) — refs fade in from the top; draw the destination (Moon) AFTER the bar or it hides. Counters spoken at line start: `dur` 0.2–0.3 + ease out. First draft ran 62 s — cut words, speed 1.0, gap 0.3.
 - 2026-12-07 PIL `ImageDraw` replaces pixels on RGBA; draw translucent overlays on a separate layer and `alpha_composite`.
 - 2026-12-07 Rectangle from slices is πR wide — keep R ≤ 270.
 - Rice video review: hook needs one focal number; no text cross-dissolve; numbers sync ±0.3 s to speech; add a scale reference; graphs full width.
