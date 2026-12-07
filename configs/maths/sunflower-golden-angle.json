@@ -1,349 +1,357 @@
 {
- "channel": "maths",
- "slug": "sunflower-golden-angle",
- "name": "Sunflower_Golden_Angle",
- "lines": [
-  {
-   "text": "Every sunflower is solving a math problem.",
-   "caption": [
-    "Every sunflower is solving",
-    "a math problem."
-   ],
-   "speed": 1.0,
-   "gap": 0.5,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 1100,
-     "angle": 137.50776405,
-     "R": 290,
-     "petals": 1,
-     "spin": 6
+  "channel": "maths",
+  "slug": "sunflower-golden-angle",
+  "name": "Sunflower_Golden_Angle",
+  "lines": [
+    {
+      "text": "Every sunflower is solving a math problem.",
+      "caption": [
+        "Every sunflower is solving",
+        "a math problem."
+      ],
+      "speed": 1.0,
+      "gap": 0.5,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 1100,
+          "angle": 137.50776405,
+          "R": 290,
+          "petals": 1,
+          "spin": 6
+        },
+        "big": "",
+        "fx": []
+      }
     },
-    "big": "",
-    "fx": []
-   }
-  },
-  {
-   "text": "Where should the next seed go?",
-   "caption": [
-    "Where should",
-    "the next seed go?"
-   ],
-   "speed": 1.0,
-   "gap": 0.6,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 1,
-     "angle": 137.50776405,
-     "R": 208
+    {
+      "text": "Where should the next seed go?",
+      "caption": [
+        "Where should",
+        "the next seed go?"
+      ],
+      "speed": 1.0,
+      "gap": 0.6,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 1,
+          "angle": 137.50776405,
+          "R": 208
+        },
+        "to": {
+          "N": 12
+        },
+        "fx": [
+          {
+            "type": "pop",
+            "at": 0.2,
+            "n": 11,
+            "span": 1.3
+          }
+        ]
+      }
     },
-    "to": {
-     "N": 12
+    {
+      "text": "Turn a quarter circle each time, and you get four straight lines.",
+      "caption": [
+        "Turn a quarter circle each time,",
+        "and you get four straight lines."
+      ],
+      "speed": 1.0,
+      "gap": 0.25,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 12,
+          "angle": 90,
+          "R": 70
+        },
+        "to": {
+          "N": 342,
+          "R": 400
+        },
+        "big": "90°",
+        "label": "turn per seed"
+      }
     },
-    "fx": [
-     {
-      "type": "pop",
-      "at": 0.2,
-      "n": 11,
-      "span": 1.3
-     }
-    ]
-   }
-  },
-  {
-   "text": "Turn a quarter circle each time, and you get four straight lines.",
-   "caption": [
-    "Turn a quarter circle each time,",
-    "and you get four straight lines."
-   ],
-   "speed": 1.0,
-   "gap": 0.25,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 12,
-     "angle": 90,
-     "R": 70
+    {
+      "text": "Wasted space.",
+      "caption": [
+        "Wasted",
+        "space."
+      ],
+      "speed": 1.0,
+      "gap": 0.45
     },
-    "to": {
-     "N": 342,
-     "R": 400
+    {
+      "text": "A third of a circle? Three arms. Still gaps.",
+      "caption": [
+        "A third of a circle? Three arms.",
+        "Still gaps."
+      ],
+      "speed": 1.0,
+      "gap": 0.5,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 12,
+          "angle": 120,
+          "R": 70
+        },
+        "to": {
+          "N": 342,
+          "R": 400
+        },
+        "big": "120°",
+        "label": "turn per seed"
+      }
     },
-    "big": "90°",
-    "label": "turn per seed"
-   }
-  },
-  {
-   "text": "Wasted space.",
-   "caption": [
-    "Wasted",
-    "space."
-   ],
-   "speed": 1.0,
-   "gap": 0.45
-  },
-  {
-   "text": "A third of a circle? Three arms. Still gaps.",
-   "caption": [
-    "A third of a circle? Three arms.",
-    "Still gaps."
-   ],
-   "speed": 1.0,
-   "gap": 0.5,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 12,
-     "angle": 120,
-     "R": 70
+    {
+      "text": "Now try one hundred thirty seven point five degrees.",
+      "caption": [
+        "Now try",
+        "137.5 degrees."
+      ],
+      "speed": 0.92,
+      "gap": 0.9,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 700,
+          "angle": 120,
+          "R": 400
+        },
+        "to": {
+          "angle": 137.50776405
+        },
+        "ease": "out",
+        "dur": 0.85,
+        "big": "{angle:.1f}°",
+        "label": "turn per seed",
+        "fx": [
+          {
+            "type": "riser"
+          },
+          {
+            "type": "chime",
+            "at": 2.6
+          }
+        ]
+      }
     },
-    "to": {
-     "N": 342,
-     "R": 400
+    {
+      "text": "No lines. No gaps. Every seed fits perfectly.",
+      "caption": [
+        "No lines. No gaps.",
+        "Every seed fits perfectly."
+      ],
+      "speed": 0.95,
+      "gap": 0.5,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 700,
+          "angle": 137.50776405,
+          "R": 400,
+          "spin": 8
+        },
+        "to": {
+          "N": 1200
+        },
+        "continue": true,
+        "big": "137.5°",
+        "big_color": "gold",
+        "label": "the golden angle"
+      }
     },
-    "big": "120°",
-    "label": "turn per seed"
-   }
-  },
-  {
-   "text": "Now try one hundred thirty seven point five degrees.",
-   "caption": [
-    "Now try",
-    "137.5 degrees."
-   ],
-   "speed": 0.92,
-   "gap": 0.9,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 700,
-     "angle": 120,
-     "R": 400
+    {
+      "text": "This is the golden angle. It comes from the golden ratio, one point six one eight.",
+      "caption": [
+        "This is the golden angle.",
+        "It comes from the golden ratio, 1.618."
+      ],
+      "speed": 1.0,
+      "gap": 0.45,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 1200,
+          "angle": 137.50776405,
+          "R": 400,
+          "spin": 8
+        },
+        "big": "φ = 1.618…",
+        "big_color": "gold",
+        "label": "360° ÷ φ² = 137.5°"
+      }
     },
-    "to": {
-     "angle": 137.50776405
+    {
+      "text": "It never repeats itself, so the seeds never line up.",
+      "caption": [
+        "It never repeats itself,",
+        "so the seeds never line up."
+      ],
+      "speed": 1.0,
+      "gap": 0.5,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 1000,
+          "angle": 135.30776405,
+          "R": 400
+        },
+        "to": {
+          "angle": 137.50776405
+        },
+        "ease": "out",
+        "big": "{angle:.2f}°",
+        "label": "turn per seed"
+      }
     },
-    "ease": "out",
-    "dur": 0.85,
-    "big": "{angle:.1f}°",
-    "label": "turn per seed",
-    "fx": [
-     {
-      "type": "riser"
-     },
-     {
-      "type": "chime",
-      "at": 2.6
-     }
-    ]
-   }
-  },
-  {
-   "text": "No lines. No gaps. Every seed fits perfectly.",
-   "caption": [
-    "No lines. No gaps.",
-    "Every seed fits perfectly."
-   ],
-   "speed": 0.95,
-   "gap": 0.5,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 700,
-     "angle": 137.50776405,
-     "R": 400,
-     "spin": 8
+    {
+      "text": "Now count the spirals. Thirty four one way. Fifty five the other.",
+      "caption": [
+        "Now count the spirals.",
+        "34 one way. 55 the other."
+      ],
+      "speed": 0.97,
+      "gap": 0.4,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 1000,
+          "angle": 137.50776405,
+          "R": 400,
+          "mode": "f34"
+        },
+        "big": "34",
+        "big_color": "gold",
+        "label": "spirals",
+        "fx": [
+          {
+            "type": "chime",
+            "at": 0
+          }
+        ]
+      }
     },
-    "to": {
-     "N": 1200
+    {
+      "text": "Those are Fibonacci numbers. Inside a flower.",
+      "caption": [
+        "Those are Fibonacci numbers.",
+        "Inside a flower."
+      ],
+      "speed": 0.97,
+      "gap": 0.5,
+      "scene": {
+        "block": "typed",
+        "from": {
+          "text": "1, 1, 2, 3, 5, 8, 13, 21,|34, 55, 89",
+          "prog": 0,
+          "size": 80,
+          "gold_words": "34,,55,"
+        },
+        "to": {
+          "prog": 1
+        },
+        "dur": 0.6,
+        "fx": [
+          {
+            "type": "tick",
+            "n": 11,
+            "span": 1.8
+          }
+        ]
+      }
     },
-    "continue": true,
-    "big": "137.5°",
-    "big_color": "gold",
-    "label": "the golden angle"
-   }
-  },
-  {
-   "text": "This is the golden angle. It comes from the golden ratio, one point six one eight.",
-   "caption": [
-    "This is the golden angle.",
-    "It comes from the golden ratio, 1.618."
-   ],
-   "speed": 1.0,
-   "gap": 0.45,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 1200,
-     "angle": 137.50776405,
-     "R": 400,
-     "spin": 8
+    {
+      "text": "Pinecones and pineapples use the same trick.",
+      "caption": [
+        "Pinecones and pineapples",
+        "use the same trick."
+      ],
+      "speed": 1.0,
+      "gap": 0.45,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 300,
+          "angle": 137.50776405,
+          "R": 300,
+          "mode": "pine",
+          "squash": 1.3,
+          "spin": 20
+        },
+        "big": "",
+        "label": "pinecones · pineapples"
+      }
     },
-    "big": "φ = 1.618…",
-    "big_color": "gold",
-    "label": "360° ÷ φ² = 137.5°"
-   }
-  },
-  {
-   "text": "It never repeats itself, so the seeds never line up.",
-   "caption": [
-    "It never repeats itself,",
-    "so the seeds never line up."
-   ],
-   "speed": 1.0,
-   "gap": 0.5,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 1000,
-     "angle": 135.30776405,
-     "R": 400
+    {
+      "text": "No calculator. Just a flower doing maths for millions of years.",
+      "caption": [
+        "No calculator. Just a flower",
+        "doing maths for millions of years."
+      ],
+      "speed": 0.97,
+      "gap": 0.5,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 1100,
+          "angle": 137.50776405,
+          "R": 330,
+          "petals": 0
+        },
+        "to": {
+          "R": 290,
+          "petals": 1,
+          "spin": 6
+        }
+      }
     },
-    "to": {
-     "angle": 137.50776405
-    },
-    "ease": "out",
-    "big": "{angle:.2f}°",
-    "label": "turn per seed"
-   }
-  },
-  {
-   "text": "Now count the spirals. Thirty four one way. Fifty five the other.",
-   "caption": [
-    "Now count the spirals.",
-    "34 one way. 55 the other."
-   ],
-   "speed": 0.97,
-   "gap": 0.4,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 1000,
-     "angle": 137.50776405,
-     "R": 400,
-     "mode": "f34"
-    },
-    "big": "34",
-    "big_color": "gold",
-    "label": "spirals",
-    "fx": [
-     {
-      "type": "chime",
-      "at": 0
-     }
-    ]
-   }
-  },
-  {
-   "text": "Those are Fibonacci numbers. Inside a flower.",
-   "caption": [
-    "Those are Fibonacci numbers.",
-    "Inside a flower."
-   ],
-   "speed": 0.97,
-   "gap": 0.5,
-   "scene": {
-    "block": "typed",
-    "from": {
-     "text": "1, 1, 2, 3, 5, 8, 13, 21,|34, 55, 89",
-     "prog": 0,
-     "size": 80,
-     "gold_words": "34,,55,"
-    },
-    "to": {
-     "prog": 1
-    },
-    "dur": 0.6,
-    "fx": [
-     {
-      "type": "tick",
-      "n": 11,
-      "span": 1.8
-     }
-    ]
-   }
-  },
-  {
-   "text": "Pinecones and pineapples use the same trick.",
-   "caption": [
-    "Pinecones and pineapples",
-    "use the same trick."
-   ],
-   "speed": 1.0,
-   "gap": 0.45,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 300,
-     "angle": 137.50776405,
-     "R": 300,
-     "mode": "pine",
-     "squash": 1.3,
-     "spin": 20
-    },
-    "big": "",
-    "label": "pinecones · pineapples"
-   }
-  },
-  {
-   "text": "No calculator. Just a flower doing maths for millions of years.",
-   "caption": [
-    "No calculator. Just a flower",
-    "doing maths for millions of years."
-   ],
-   "speed": 0.97,
-   "gap": 0.5,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 1100,
-     "angle": 137.50776405,
-     "R": 330,
-     "petals": 0
-    },
-    "to": {
-     "R": 290,
-     "petals": 1,
-     "spin": 6
+    {
+      "text": "Send this to the friend who says maths is useless.",
+      "caption": [
+        "Send this to the friend",
+        "who says maths is useless."
+      ],
+      "speed": 1.0,
+      "gap": 0.3,
+      "scene": {
+        "block": "phyllotaxis",
+        "from": {
+          "N": 1100,
+          "angle": 137.50776405,
+          "R": 290,
+          "petals": 1,
+          "spin": 6
+        }
+      }
     }
-   }
+  ],
+  "thumbnail": {
+    "at": 0.0,
+    "line1": "EVERY SUNFLOWER IS",
+    "line2": "DOING MATHS"
   },
-  {
-   "text": "Send this to the friend who says maths is useless.",
-   "caption": [
-    "Send this to the friend",
-    "who says maths is useless."
-   ],
-   "speed": 1.0,
-   "gap": 0.3,
-   "scene": {
-    "block": "phyllotaxis",
-    "from": {
-     "N": 1100,
-     "angle": 137.50776405,
-     "R": 290,
-     "petals": 1,
-     "spin": 6
-    }
-   }
-  }
- ],
- "thumbnail": {
-  "at": 0.0,
-  "line1": "EVERY SUNFLOWER IS",
-  "line2": "DOING MATHS"
- },
- "youtube": {
-  "title": "Every sunflower is solving a maths problem 🌻 #shorts",
-  "hashtags": [
-   "#maths",
-   "#goldenratio",
-   "#fibonacci"
-  ]
- },
- "sources": [
-  "Vogel H. (1979) A better way to construct the sunflower head, Mathematical Biosciences 44"
- ]
+  "youtube": {
+    "title": "Every sunflower is solving a maths problem 🌻 #shorts",
+    "hashtags": [
+      "#maths",
+      "#goldenratio",
+      "#fibonacci",
+      "#sunflower",
+      "#mathsinnature",
+      "#class10maths",
+      "#shorts"
+    ],
+    "description": "Where should a sunflower put its next seed? Turn 90° and you get 4 straight lines. Turn 120°, 3 arms. Still gaps.\nTurn 137.5° — the golden angle — and every seed fits with no lines and no gaps.\nThe trick: 137.5° = 360° × (1 − 1/φ), where φ = 1.618 (the golden ratio). It never repeats, so seeds never line up.\nCount the spirals: often 34 one way, 55 the other — Fibonacci numbers. Pinecones and pineapples do it too.",
+    "title_hi": "हर सूरजमुखी गणित का एक सवाल हल कर रहा है 🌻",
+    "title_mr": "प्रत्येक सूर्यफूल गणिताचं एक कोडं सोडवतंय 🌻"
+  },
+  "sources": [
+    "Vogel H. (1979) A better way to construct the sunflower head, Mathematical Biosciences 44"
+  ],
+  "pinned_comment": "Find a sunflower, pinecone or pineapple and count the spirals. Did you get a Fibonacci number? 🌻"
 }
