@@ -1,3 +1,18 @@
-{"name": "FactFlow Maths", "watermark": "FACTFLOW  MATHS", "engine": "concept", "music": "musicbox",
- "caption_font": "Inter-SemiBold.otf", "caption_size": 64, "big_font": "InterDisplay-Bold.otf", "label_font": "InterDisplay-Medium.otf",
- "thumb_font": "InterDisplay-Bold.otf", "beat": 2.5}
+{
+ "name": "FactFlow Maths",
+ "watermark": "FACTFLOW  MATHS",
+ "engine": "concept",
+ "music": "musicbox",
+ "caption_font": "Inter-SemiBold.otf",
+ "caption_size": 64,
+ "big_font": "InterDisplay-Bold.otf",
+ "label_font": "InterDisplay-Medium.otf",
+ "thumb_font": "InterDisplay-Bold.otf",
+ "beat": 2.5,
+ "upload": {
+  "footer": "🔔 Subscribe for a new Short every day: https://www.youtube.com/@FactFlowMaths?sub_confirmation=1\n📩 Collaborations: helpflowgridlabs@gmail.com",
+  "category": "Education",
+  "audience": "No, it's not made for kids",
+  "language": "English"
+ }
+}

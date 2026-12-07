@@ -49,8 +49,15 @@ def thumbnail(frame_rgb, l1, l2, ch, br, path):
     for t, f, c, y in L: d.text((W/2, y), t, font=f, fill=c, anchor='mm', stroke_width=4, stroke_fill=(20, 10, 0))
     im.convert('RGB').save(path, quality=93)
 
-def upload_pack(cfg, path):
-    y = cfg.get('youtube', {}); L = [f"# {cfg['slug']}", '', '## Title', y.get('title', ''), '', '## Description', y.get('description', ''), '',
-         '## Hashtags', ' '.join(y.get('hashtags', [])), '', '## Hindi title', y.get('title_hi', ''), '', '## Marathi title', y.get('title_mr', ''), '',
-         '## Pinned comment', cfg.get('pinned_comment', ''), '', '## Sources'] + [f"- {s}" for s in cfg.get('sources', [])]
+def upload_pack(cfg, ch, path):
+    """Copy-paste-ready YouTube upload text. Also printed at the end of every build."""
+    y = cfg.get('youtube', {}); u = ch.get('upload', {}); tags = ' '.join(y.get('hashtags', []))
+    desc = '\n\n'.join(x for x in [y.get('description', ''), u.get('footer', ''), tags] if x)
+    L = ['TITLE', y.get('title', ''), '', 'DESCRIPTION', desc, '', 'HASHTAGS', tags, '']
+    if y.get('title_hi'): L += ['HINDI TITLE', y['title_hi'], '']
+    if y.get('title_mr'): L += ['MARATHI TITLE', y['title_mr'], '']
+    if cfg.get('pinned_comment'): L += ['PINNED COMMENT', cfg['pinned_comment'], '']
+    L += ['SETTINGS', f"Category: {u.get('category', '')} · Audience: {u.get('audience', '')} · Language: {u.get('language', '')} · Captions: upload captions_en.srt"]
+    if cfg.get('sources'): L += ['', 'SOURCES (for you, not for YouTube)'] + [f"- {x}" for x in cfg['sources']]
     open(path, 'w').write('\n'.join(L))
+    return '\n'.join(L)

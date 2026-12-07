@@ -7,7 +7,7 @@ One chat = one video. Target cost: under 1M tokens. Do not re-read engine code; 
 2. **Write** `configs/<channel>/<slug>.json` — script + scenes (maths) or script + shots (chronicle). Copy the nearest example config; change only content.
 3. **Stills:** `python make_video.py configs/<channel>/<slug>.json --stills` → open `out/<slug>/sheet.jpg` ONCE. Fix the config, re-run with `--reuse-voice` if the text didn't change. Max 2 sheet reviews.
 4. **Build:** `python make_video.py configs/<channel>/<slug>.json --reuse-voice` → prints duration, file size, QA verdict. Sound/finish-only fixes: add `--reuse-render`.
-5. **Deliver:** send `out/<slug>/<name>.mp4`, `thumb.jpg`, `captions_en.srt`, `upload.md`. Commit the config. Add any new rule to `LESSONS.md`.
+5. **Deliver:** send `out/<slug>/<name>.mp4`, `thumb.jpg`, `captions_en.srt`. **Paste the full UPLOAD TEXT block (printed at the end of the build) into chat** — title, description, hashtags, Hindi/Marathi titles, pinned comment, settings — so the user can copy it straight into YouTube. Commit the config. Add any new rule to `LESSONS.md`.
 
 ## Rules that save tokens
 - Never print or cat engine files. `python -c` + `grep` only when debugging one function.

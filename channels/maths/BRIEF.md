@@ -22,4 +22,4 @@ Numeric params interpolate from→to; text params switch halfway.
 | `grid` | total, shown, cols, size, color, highlight "a-b" |
 | `typed` | text ('\|' newline), prog 0–1, size, color, gold_words "34,55" |
 
-Extras: `thumbnail {at, line1, line2}`, `youtube {title, description, hashtags, title_hi, title_mr}`, `pinned_comment`, `sources`.
+Upload text (ALWAYS fill): `youtube {title (≤70 chars, hook number + #shorts), description (2–4 lines: hook, payoff, formula/fact, real-life link), hashtags (5–7), title_hi, title_mr}`, `pinned_comment` (a question that invites replies), `sources`. Subscribe + collab footer is added automatically. Also: `thumbnail {at, line1, line2}`.

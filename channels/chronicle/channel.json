@@ -1,3 +1,18 @@
-{"name": "FactFlow Chronicle", "watermark": "FACTFLOW  CHRONICLE", "engine": "story", "music": "tanpura",
- "caption_font": "Marcellus-Regular.ttf", "caption_size": 72, "big_font": "Cinzel-Variable.ttf", "label_font": "Marcellus-Regular.ttf",
- "thumb_font": "Cinzel-Variable.ttf", "beat": 1.25}
+{
+ "name": "FactFlow Chronicle",
+ "watermark": "FACTFLOW  CHRONICLE",
+ "engine": "story",
+ "music": "tanpura",
+ "caption_font": "Marcellus-Regular.ttf",
+ "caption_size": 72,
+ "big_font": "Cinzel-Variable.ttf",
+ "label_font": "Marcellus-Regular.ttf",
+ "thumb_font": "Cinzel-Variable.ttf",
+ "beat": 1.25,
+ "upload": {
+  "footer": "🔔 Subscribe for a new Short every day: https://www.youtube.com/@FactFlowChronicle?sub_confirmation=1\n📩 Collaborations: helpflowgridlabs@gmail.com",
+  "category": "Entertainment",
+  "audience": "No, it's not made for kids",
+  "language": "English"
+ }
+}

@@ -41,10 +41,11 @@ if __name__ == '__main__':
     finish.srt(tl, os.path.join(out, 'captions_en.srt'))
     th = cfg.get('thumbnail', {})
     if th: finish.thumbnail(fn(th.get('at', 0.0)), th['line1'], th['line2'], ch, br, os.path.join(out, 'thumb.jpg'))
-    finish.upload_pack(cfg, os.path.join(out, 'upload.md'))
+    pack = finish.upload_pack(cfg, ch, os.path.join(out, 'upload.md'))
     import subprocess
     r = subprocess.run([sys.executable, 'engine/qa_check.py', os.path.join(out, f'{name}.mp4'), os.path.join(out, 'timeline.json')], capture_output=True, text=True)
     bad = [l for l in r.stdout.splitlines() if '| WARN' in l or '| FAIL' in l]
     size = os.path.getsize(os.path.join(out, f'{name}_drive.mp4'))/1e6
     print(f"done in {time.time()-t0:.0f}s · {name}.mp4 · drive copy {size:.1f} MB · QA: {'PASS' if not bad else str(len(bad)) + ' issue(s)'}")
     for l in bad: print('  ' + l)
+    print('\n===== UPLOAD TEXT (paste into YouTube) =====\n' + pack)
