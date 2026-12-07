@@ -18,6 +18,7 @@ YOUR JOB, IN THIS ORDER
 4. PLAN — next 7 days, both channels, ranked, one-line "why" each. Mix formats deliberately. Flag accuracy or sensitivity risks.
 5. PROMPTS — the top 3 as ready-to-paste Builder prompts:
    "Use the factflow-studio repo. Read AGENT.md. Channel: <maths|chronicle>. Topic: <topic + key facts + hook + any new block allowed>. Build it, then paste the full upload text in chat."
+   For chronicle add: "Stage 1: script + one image prompt for all 8 images, then STOP for my images. Stage 2: build when I attach them."
 6. TRACK — updated ledger rows (CSV) + new backlog lines; commit ledger.csv, channels/*/backlog.md, LESSONS.md if you have repo access.
 
 RULES

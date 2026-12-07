@@ -2,6 +2,9 @@
 
 One chat = one video. Target cost: under 1M tokens. Do not re-read engine code; it works. Do not rewrite blocks; write a config.
 
+## Chronicle = images needed (2 stages, same chat)
+If `channel: chronicle` and `configs/chronicle/<slug>/` has no images: write the config + ONE image prompt for all 8 images (from `channels/chronicle/image_prompt.md`, portrait 9:16, same style, numbered 1–8 with the image key for each), paste the prompt in chat, and **STOP**. Do not try to generate, download or fake images. When the user attaches the 8 images, save them in order as `configs/chronicle/<slug>/<key>.png`, then continue from step 3.
+
 ## The 5 steps
 1. **Read** `channels/<channel>/BRIEF.md` (and `channels/<channel>/backlog.md` only if no topic was given).
 2. **Write** `configs/<channel>/<slug>.json` — script + scenes (maths) or script + shots (chronicle). Copy the nearest example config; change only content.

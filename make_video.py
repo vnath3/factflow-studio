@@ -23,6 +23,9 @@ def _half(cfg_path, a, b, path):
 if __name__ == '__main__':
     cfg_path = sys.argv[1]; stills = '--stills' in sys.argv; t0 = time.time()
     cfg, ch, br, out = load(cfg_path)
+    if ch['engine'] == 'story':
+        d = os.path.dirname(os.path.abspath(cfg_path)); miss = [v for v in cfg.get('images', {}).values() if not os.path.exists(os.path.join(d, v))]
+        if miss: sys.exit(f"WAITING FOR IMAGES: {len(miss)} missing ({', '.join(miss)}). Give the user the image prompt and stop.")
     reuse = '--reuse-voice' in sys.argv and os.path.exists(os.path.join(out, 'timeline.json'))
     tl = json.load(open(os.path.join(out, 'timeline.json'))) if reuse else tts(cfg, br, out)
     long_lines = [l['text'] for l in tl if len(l['text'].split()) > 14]
