@@ -32,4 +32,9 @@
 | 28 | Pascal's triangle hidden in Meru Prastara (Pingala) | typed_sequence | history |
 | 29 | Why cricket run-rate maths decides DLS targets (simplified) | curve | cricket |
 | 30 | Infinite ₹1 + ₹0.5 + ₹0.25 … = ₹2 | bars | — |
-Done: sunflower / golden angle (demo), paper fold → Moon (#2).
+| 31 | Forgetting curve: why revision beats rereading | curve (+ decay fn) | board exams — slot for January |
+| 32 | Dec 21: why the shortest day happens (daylight sine curve) | curve (+ sine fn) | winter solstice |
+| 33 | Kolam / rangoli grid maths (cross-over with Chronicle Margazhi) | grid + typed | Tamil Nadu, Margazhi |
+Build-cost note (2026-12-07): existing blocks = phyllotaxis, slices, curve, grid, scale, typed. Rows tagged simulation / point_field / bars / geometry need a NEW block.
+Scheduled: #26 (1% daily) 10 Dec · birthday #6 11 Dec · #19 Ramanujan 20 Dec (National Maths Day 22 Dec).
+Done: sunflower / golden angle (demo), paper fold → Moon (#2), circle area.

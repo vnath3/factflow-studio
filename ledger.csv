@@ -5,3 +5,11 @@ date,channel,slug,topic,format,hook_type,views_48h,avg_pct_viewed,like_pct,views
 ,maths,rice-chessboard,Rice on a chessboard (2^64),concept,number,,,,,built in separate project
 ,maths,circle-area,Why circle area is πr²,concept,question,,,,,first lean-engine build
 ,maths,paper-fold-moon,Fold paper 42 times = Moon,concept,callback,,,,,first video with a new block (scale)
+2026-12-10,maths,one-percent-daily,1% better daily = 37.8x in a year,concept,number,,,,,PLANNED — curve exp; New Year run-up
+2026-12-09,chronicle,vitthal-brick,Why Vitthal stands on a brick,story-hypnotic,twist,,,,,PLANNED — evergreen CONTROL for peg test
+2026-12-11,maths,birthday-23,23 people → 50% share a birthday,concept,question,,,,,PLANNED — grid block; tests question hook
+2026-12-13,chronicle,khandoba-bhandara,Why Maharashtra throws turmeric at Khandoba,story-hypnotic,twist,,,,,PLANNED — pegged Champa Shashti 15 Dec
+2026-12-14,chronicle,kharmas-donkeys,Kharmas: donkeys pull the Sun's chariot,story-hypnotic,twist,,,,,PLANNED — pegged Kharmas 16 Dec
+2026-12-18,chronicle,gita-battlefield,Why the Gita was spoken on a battlefield,story-hypnotic,twist,,,,,PLANNED — pegged Gita Jayanti 20 Dec; build by 12 Dec
+2026-12-20,maths,ramanujan-1729,Ramanujan's taxi number 1729,concept,number,,,,,PLANNED — pegged National Maths Day 22 Dec
+2026-12-21,chronicle,datta-three-heads,Why Dattatreya has three heads,story-hypnotic,twist,,,,,PLANNED — pegged Datta Jayanti 23 Dec; sensitivity: Anasuya test

@@ -2,8 +2,8 @@
 
 | # | Topic (hook angle) | Story core | Timing |
 |---|---|---|---|
-| 1 | Why Dattatreya has three heads | Anasuya's test by the Trimurti | Datta Jayanti (Dec) — verify date |
-| 2 | Why the Gita was spoken on a battlefield | Arjuna's collapse at Kurukshetra | Gita Jayanti (Dec) — verify date |
+| 1 | Why Dattatreya has three heads | Anasuya's test by the Trimurti | Datta Jayanti 23 Dec 2026 (verified) — sensitivity: tell Anasuya's test without detail |
+| 2 | Why the Gita was spoken on a battlefield | Arjuna's collapse at Kurukshetra | Gita Jayanti 20 Dec 2026 India (verified) |
 | 3 | Why Vitthal stands on a brick | Pundalik serving his parents | Thursdays / Ekadashi; Maharashtra audience |
 | 4 | Why Shiva's throat is blue | Halahala at the Samudra Manthan | Mondays / Mahashivratri |
 | 5 | Why Ganesha has one tusk | Writing the Mahabharata (one popular version) | Wednesdays |
@@ -32,4 +32,9 @@
 | 28 | Why crows are fed in Pitru Paksha | Ancestors and crows (belief) | Pitru Paksha |
 | 29 | Why Parvati made Ganesha from turmeric paste | Origin of Ganesha | Ganesh Chaturthi |
 | 30 | Why Lord Jagannath has big round eyes | Unfinished idol legend | Rath Yatra |
+| 31 | Why weddings pause in Kharmas | Surya's horses rest, donkeys pull the chariot (legend) | Kharmas 16 Dec–14 Jan |
+| 32 | Why Jejuri throws turmeric (bhandara) at Khandoba | Martanda Bhairava vs Mani & Malla | Champa Shashti 15 Dec |
+| 33 | Why Vaikuntha's gates open one day a year | Vaikuntha Ekadashi | 20 Dec (clashes with Gita, so skip in 2026) |
+| 34 | Why women draw kolams before dawn in Margazhi | Andal / Margazhi tradition | from 16 Dec |
+Scheduled: Vitthal 9 Dec · Khandoba 13 Dec · Kharmas 14 Dec · Gita 18 Dec · Datta 21 Dec.
 Done: coconut/Trishanku, Hanuman/sindoor.
