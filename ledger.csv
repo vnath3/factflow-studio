@@ -1,16 +1,16 @@
 date,channel,slug,topic,format,hook_type,views_48h,avg_pct_viewed,like_pct,views_7d,notes
 2026-11,chronicle,coconut-trishanku,Coconut was once a king's head,story-classic,twist,127 (5h),,6.3,,strong engagement
 2026-11,chronicle,hanuman-sindoor,Why Hanuman is orange,story-hypnotic,twist,,,,,
-,maths,sunflower-golden-angle,Sunflower golden angle,concept,statement,,,,,not yet posted
-,maths,rice-chessboard,Rice on a chessboard (2^64),concept,number,,,,,built in separate project
-,maths,circle-area,Why circle area is πr²,concept,question,,,,,first lean-engine build
-,maths,paper-fold-moon,Fold paper 42 times = Moon,concept,callback,,,,,first video with a new block (scale)
-2026-12-09,maths,one-percent-daily,1% better daily = 37.8x in a year,concept,number,,,,,PLANNED — curve exp; New Year run-up
+,maths,sunflower-golden-angle,Sunflower golden angle,concept,statement,,,,,ANALYSIS SET #5 — post now; nature family
+,maths,rice-chessboard,Rice on a chessboard (2^64),concept,number,,,,,PUBLISHED (0:53) — exponential family; built in separate project
+,maths,circle-area,Why circle area is πr²,concept,question,,,,,PUBLISHED (0:53) — geometry family; title "Every circle is secretly a rectangle"
+,maths,paper-fold-moon,Fold paper 42 times = Moon,concept,callback,,,,,PUBLISHED (0:54) — exponential family; scale block
+2026-12-09,maths,one-percent-daily,1% better daily = 37.8x in a year,concept,number,,,,,HOLD until analysis (3rd/4th exponential video would confound it) — curve exp; New Year run-up
 2026-12-09,chronicle,vitthal-brick,Why Vitthal stands on a brick,story-hypnotic,twist,,,,,PAUSED (maths focus 2026-12-07) — evergreen CONTROL for peg test
-2026-12-10,maths,birthday-23,23 people → 50% share a birthday,concept,question,,,,,PLANNED — grid block; tests question hook
+,maths,birthday-23,23 students → 50% shared birthday,concept,number,,,,,PUBLISHED (0:49) — probability family; config not in repo
 2026-12-13,chronicle,khandoba-bhandara,Why Maharashtra throws turmeric at Khandoba,story-hypnotic,twist,,,,,PAUSED (maths focus 2026-12-07) — pegged Champa Shashti 15 Dec
 2026-12-14,chronicle,kharmas-donkeys,Kharmas: donkeys pull the Sun's chariot,story-hypnotic,twist,,,,,PAUSED (maths focus 2026-12-07) — pegged Kharmas 16 Dec
 2026-12-18,chronicle,gita-battlefield,Why the Gita was spoken on a battlefield,story-hypnotic,twist,,,,,PAUSED (maths focus 2026-12-07) — pegged Gita Jayanti 20 Dec; build by 12 Dec
-2026-12-20,maths,ramanujan-1729,Ramanujan's taxi number 1729,concept,number,,,,,PLANNED — pegged National Maths Day 22 Dec
+2026-12-20,maths,ramanujan-1729,Ramanujan's taxi number 1729,concept,number,,,,,ANALYSIS SET #6 — India-history family; PLANNED — pegged National Maths Day 22 Dec
 2026-12-21,chronicle,datta-three-heads,Why Dattatreya has three heads,story-hypnotic,twist,,,,,PAUSED (maths focus 2026-12-07) — pegged Datta Jayanti 23 Dec; sensitivity: Anasuya test
-2026-12-11,maths,rule-of-72,Rule of 72: when your money doubles,concept,statement,,,,,PLANNED — curve + typed; hook-type test
+2026-12-11,maths,rule-of-72,Rule of 72: when your money doubles,concept,statement,,,,,HOLD until analysis (3rd/4th exponential video would confound it) — curve + typed; hook-type test

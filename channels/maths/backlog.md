@@ -36,5 +36,5 @@
 | 32 | Dec 21: why the shortest day happens (daylight sine curve) | curve (+ sine fn) | winter solstice |
 | 33 | Kolam / rangoli grid maths (cross-over with Chronicle Margazhi) | grid + typed | Tamil Nadu, Margazhi |
 Build-cost note (2026-12-07): existing blocks = phyllotaxis, slices, curve, grid, scale, typed. Rows tagged simulation / point_field / bars / geometry need a NEW block.
-Scheduled (maths-only sprint): paper fold 8 Dec · #26 1% daily 9 Dec · #6 birthday 10 Dec · #4 Rule of 72 11 Dec · circle area 12 Dec · sunflower 13 Dec · #19 Ramanujan 20 Dec (National Maths Day 22 Dec). Hook test: number vs question vs statement.
-Done: sunflower / golden angle (demo), paper fold → Moon (#2), circle area.
+Analysis set (6): paper fold, rice, birthday, circle area [published] + sunflower [post now] + #19 Ramanujan [post 18–20 Dec]. HOLD #26 1% and #4 Rule of 72 (exponential family already has 2).
+Done/published: paper fold (#2), rice (#1), birthday (#6), circle area. Built: sunflower.
