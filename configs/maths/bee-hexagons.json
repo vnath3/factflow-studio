@@ -1,0 +1,393 @@
+{
+  "channel": "maths",
+  "slug": "bee-hexagons",
+  "name": "Bee_Hexagons",
+  "lines": [
+    {
+      "text": "Bees found the answer to a maths problem humans only proved in nineteen ninety-nine.",
+      "caption": [
+        "Bees found the answer to a maths problem",
+        "humans only proved in 1999."
+      ],
+      "speed": 1.0,
+      "gap": 0.5,
+      "scene": {
+        "block": "tiling",
+        "from": {
+          "shape": "hexagon",
+          "cols": 7,
+          "rows": 6,
+          "fill": 0.55
+        },
+        "big": "1999",
+        "big_color": "gold",
+        "fx": [
+          {
+            "type": "boom",
+            "at": 0
+          }
+        ]
+      }
+    },
+    {
+      "text": "How would you store honey using the least wax?",
+      "caption": [
+        "How would you store honey",
+        "using the least wax?"
+      ],
+      "speed": 1.0,
+      "gap": 0.4,
+      "scene": {
+        "block": "tiling",
+        "from": {
+          "shape": "square",
+          "cols": 6,
+          "rows": 5,
+          "fill": 0,
+          "reveal": 0
+        },
+        "to": {
+          "reveal": 1
+        },
+        "dur": 0.7,
+        "big": "least wax?",
+        "label": "same honey · less wall",
+        "fx": [
+          {
+            "type": "pop",
+            "at": 0.2,
+            "n": 10,
+            "span": 1.6
+          }
+        ]
+      }
+    },
+    {
+      "text": "Circles use the least wall. But look at the gaps.",
+      "caption": [
+        "Circles use the least wall.",
+        "But look at the gaps."
+      ],
+      "speed": 1.0,
+      "gap": 0.4,
+      "scene": {
+        "block": "tiling",
+        "from": {
+          "shape": "circle",
+          "cols": 6,
+          "rows": 5,
+          "readout": 1,
+          "gaps": 0
+        },
+        "to": {
+          "gaps": 1
+        },
+        "dur": 0.5,
+        "big": "CIRCLE",
+        "fx": [
+          {
+            "type": "whoosh",
+            "at": 0
+          }
+        ]
+      }
+    },
+    {
+      "text": "Wasted space.",
+      "caption": [
+        "Wasted",
+        "space."
+      ],
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "Only three regular shapes fit together with no gaps.",
+      "caption": [
+        "Only 3 regular shapes",
+        "fit together with no gaps."
+      ],
+      "speed": 1.0,
+      "gap": 0.4,
+      "scene": {
+        "block": "typed",
+        "from": {
+          "text": "TRIANGLE|SQUARE|HEXAGON",
+          "prog": 0,
+          "size": 96,
+          "gold_words": "HEXAGON"
+        },
+        "to": {
+          "prog": 1
+        },
+        "dur": 0.7,
+        "fx": [
+          {
+            "type": "tick",
+            "n": 3,
+            "span": 1.6
+          }
+        ]
+      }
+    },
+    {
+      "text": "Triangles need four point five six units of wall.",
+      "caption": [
+        "Triangles need",
+        "4.56 units of wall."
+      ],
+      "speed": 1.0,
+      "gap": 0.4,
+      "scene": {
+        "block": "tiling",
+        "from": {
+          "shape": "triangle",
+          "cols": 11,
+          "rows": 5,
+          "readout": 1,
+          "reveal": 0.2
+        },
+        "to": {
+          "reveal": 1
+        },
+        "dur": 0.4,
+        "big": "TRIANGLE"
+      }
+    },
+    {
+      "text": "Squares do better: four.",
+      "caption": [
+        "Squares do better:",
+        "4.00"
+      ],
+      "speed": 1.0,
+      "gap": 0.35,
+      "scene": {
+        "block": "tiling",
+        "from": {
+          "shape": "square",
+          "cols": 6,
+          "rows": 5,
+          "readout": 1
+        },
+        "big": "SQUARE"
+      }
+    },
+    {
+      "text": "Now hexagons. Just three point seven two.",
+      "caption": [
+        "Now hexagons.",
+        "Just 3.72"
+      ],
+      "speed": 0.95,
+      "gap": 0.5,
+      "scene": {
+        "block": "tiling",
+        "from": {
+          "shape": "square",
+          "shape2": "hexagon",
+          "cols": 6,
+          "rows": 5,
+          "readout": 1,
+          "morph": 0
+        },
+        "to": {
+          "morph": 1
+        },
+        "dur": 0.75,
+        "ease": "out",
+        "big": "HEXAGON",
+        "big_color": "gold",
+        "fx": [
+          {
+            "type": "riser"
+          },
+          {
+            "type": "chime",
+            "at": 1.9
+          }
+        ]
+      }
+    },
+    {
+      "text": "That's seven percent less wax than squares, eighteen percent less than triangles.",
+      "caption": [
+        "7% less wax than squares,",
+        "18% less than triangles."
+      ],
+      "speed": 1.0,
+      "gap": 0.4,
+      "scene": {
+        "block": "tiling",
+        "from": {
+          "shape": "hexagon",
+          "cols": 6,
+          "rows": 5,
+          "readout": 0,
+          "fill": 0.45
+        },
+        "to": {
+          "fill": 0.75
+        },
+        "continue": true,
+        "big": "−7% wax",
+        "big_color": "gold",
+        "label": "vs squares  ·  −18% vs triangles"
+      }
+    },
+    {
+      "text": "Nature's answer: the closest shape to a circle that still fits perfectly.",
+      "caption": [
+        "Nature's answer: the closest shape",
+        "to a circle that still fits perfectly."
+      ],
+      "speed": 1.0,
+      "gap": 0.4,
+      "scene": {
+        "block": "tiling",
+        "from": {
+          "shape": "hexagon",
+          "cols": 6,
+          "rows": 5,
+          "ghost": 0,
+          "fill": 0.3
+        },
+        "to": {
+          "ghost": 1
+        },
+        "dur": 0.6,
+        "big": "≈ circle",
+        "big_color": "gold",
+        "label": "but no gaps"
+      }
+    },
+    {
+      "text": "Pappus of Alexandria argued this around three hundred C E.",
+      "caption": [
+        "Pappus of Alexandria",
+        "argued this around 300 CE."
+      ],
+      "speed": 1.0,
+      "gap": 0.4,
+      "scene": {
+        "block": "typed",
+        "from": {
+          "text": "Pappus of Alexandria|c. 300 CE",
+          "prog": 0,
+          "size": 84,
+          "gold_words": "300"
+        },
+        "to": {
+          "prog": 1
+        },
+        "dur": 0.6,
+        "fx": [
+          {
+            "type": "tick",
+            "n": 6,
+            "span": 1.4
+          }
+        ]
+      }
+    },
+    {
+      "text": "But the full proof came only in nineteen ninety-nine, from Thomas Hales.",
+      "caption": [
+        "But the full proof came only in 1999,",
+        "from Thomas Hales."
+      ],
+      "speed": 1.0,
+      "gap": 0.4,
+      "scene": {
+        "block": "typed",
+        "from": {
+          "text": "Honeycomb conjecture|proved 1999|Thomas Hales",
+          "prog": 0,
+          "size": 80,
+          "gold_words": "1999"
+        },
+        "to": {
+          "prog": 1
+        },
+        "dur": 0.55,
+        "fx": [
+          {
+            "type": "bell",
+            "at": 1.4
+          }
+        ]
+      }
+    },
+    {
+      "text": "Engineers copy it: aircraft panels, honeycomb cardboard, even football nets.",
+      "caption": [
+        "Engineers copy it: aircraft panels,",
+        "honeycomb cardboard, even football nets."
+      ],
+      "speed": 1.0,
+      "gap": 0.4,
+      "scene": {
+        "block": "tiling",
+        "from": {
+          "shape": "hexagon",
+          "cols": 9,
+          "rows": 9,
+          "fill": 0,
+          "color": "white",
+          "wall_w": 3
+        },
+        "big": "",
+        "label": "aircraft panels · cardboard · goal nets"
+      }
+    },
+    {
+      "text": "Send this to someone who thinks bees are just bees.",
+      "caption": [
+        "Send this to someone",
+        "who thinks bees are just bees."
+      ],
+      "speed": 1.0,
+      "gap": 0.3,
+      "scene": {
+        "block": "tiling",
+        "from": {
+          "shape": "hexagon",
+          "cols": 7,
+          "rows": 6,
+          "fill": 0.55,
+          "reveal": 0.3
+        },
+        "to": {
+          "reveal": 1
+        },
+        "dur": 0.5
+      }
+    }
+  ],
+  "thumbnail": {
+    "at": 0.0,
+    "line1": "BEES SOLVED IT.",
+    "line2": "HUMANS PROVED IT IN 1999"
+  },
+  "youtube": {
+    "title": "Bees solved a maths problem humans proved only in 1999 🐝 #shorts",
+    "hashtags": [
+      "#maths",
+      "#bees",
+      "#hexagon",
+      "#geometry",
+      "#mathsinnature",
+      "#class10maths",
+      "#shorts"
+    ],
+    "description": "How do you store the most honey with the least wax? Only 3 regular shapes tile a flat surface with no gaps: triangles, squares and hexagons.\nWall per unit area: triangle 4.56, square 4.00, hexagon 3.72 — hexagons use ~7% less wall than squares and ~18% less than triangles. Circles need less (3.54) but leave gaps.\nPappus of Alexandria argued this around 300 CE; Thomas Hales proved the honeycomb conjecture in 1999. Nature's answer came first.\nEngineers copy it in aircraft panels, honeycomb cardboard and football nets.",
+    "title_hi": "मधुमक्खियों ने वो गणित हल किया जो इंसानों ने 1999 में साबित किया 🐝",
+    "title_mr": "मधमाश्यांनी सोडवलेलं गणित माणसांनी 1999 मध्ये सिद्ध केलं 🐝"
+  },
+  "sources": [
+    "Hales T.C. (2001) The Honeycomb Conjecture, Discrete & Computational Geometry 25, 1–22",
+    "arXiv:math/9906042",
+    "Pappus of Alexandria, Collection Book V (c. 300 CE)"
+  ],
+  "pinned_comment": "Before the reveal — which shape would YOU have guessed: triangle, square, hexagon or circle? 🐝"
+}

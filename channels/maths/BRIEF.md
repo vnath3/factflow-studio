@@ -22,5 +22,6 @@ Numeric params interpolate from→to; text params switch halfway.
 | `grid` | total, shown, cols, size, color, highlight "a-b" |
 | `scale` | folds (h = unit·2^folds) or sheets (additive), unit mm (0.1), view_min mm (1.2), refs notebook,person,burj,everest,space,moon, readout 0/1 — auto-zooms |
 | `typed` | text ('\|' newline), prog 0–1, size, color, gold_words "34,55" |
+| `tiling` | shape circle/triangle/square/hexagon, shape2 + morph 0–1 (cells glide shape→shape2; keep cols/rows equal), cols, rows, size (px, equal area, auto-fits), gaps 0–1 (red pulse in gaps), readout 0–1 ("wall per area" 3.54/4.56/4.00/3.72, follows morph), fill 0–1, color gold/teal/white, wall_w, ghost 0–1 (teal equal-area circles), reveal 0–1 |
 
 Upload text (ALWAYS fill): `youtube {title (≤70 chars, hook number + #shorts), description (2–4 lines: hook, payoff, formula/fact, real-life link), hashtags (5–7), title_hi, title_mr}`, `pinned_comment` (a question that invites replies), `sources`. Subscribe + collab footer is added automatically. Also: `thumbnail {at, line1, line2}`.

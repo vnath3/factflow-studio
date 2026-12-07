@@ -1,4 +1,5 @@
 # Lessons (living list — add one line per review, newest on top)
+- 2026-12-07 Bee hexagons: `tiling` readout sits at screen ~405 — it collides with `label` (335); use one or the other per scene. Triangles need ~2× cols (11×5) to fill the box like 6×5 squares/hexagons. 51.4 s, QA pass first build.
 - 2026-12-07 Kharmas: story.events() bell lacked its 3rd field, so every chronicle build crashed in finish.sound; fixed. QA warns >58 s: aim voice <=57.5 s. No image access from the build box: draft with placeholders, then drop real PNGs into configs/chronicle/<slug>/ and rebuild.
 - 2026-12-07 Strategy: the ledger has no avg % viewed for any video, so the weekly review can't judge anything. Log 48h + 7d numbers (views, avg %, like %) for every upload.
 - 2026-12-07 Festival pegs: publish 1–2 days before the day. Check the India date (Drik/New Delhi); US-located pages show the day before.
