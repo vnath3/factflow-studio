@@ -1,0 +1,452 @@
+{
+ "channel": "chronicle",
+ "slug": "kharmas-donkeys",
+ "name": "Kharmas_Donkeys_Sun_Chariot",
+ "images": {
+  "surya": "kharmas/surya.png",
+  "horses": "kharmas/horses.png",
+  "tired": "kharmas/tired.png",
+  "pond": "kharmas/pond.png",
+  "yoke": "kharmas/yoke.png",
+  "slow": "kharmas/slow.png",
+  "puja": "kharmas/puja.png",
+  "dawn": "kharmas/dawn.png"
+ },
+ "lines": [
+  {
+   "text": "For one month every year, the Sun's chariot is pulled by donkeys.",
+   "caption": [
+    "For one month every year,",
+    "the Sun's chariot is pulled by donkeys."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.25
+  },
+  {
+   "text": "Not horses. Donkeys.",
+   "caption": [
+    "Not horses.",
+    "Donkeys."
+   ],
+   "speed": 0.93,
+   "volume": 1.0,
+   "gap": 0.35
+  },
+  {
+   "text": "Legend says Surya can never stop his chariot.",
+   "caption": [
+    "Legend says Surya",
+    "can never stop his chariot."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "If he stops, the world stops. So seven horses carry him, every day.",
+   "caption": [
+    "If he stops, the world stops.",
+    "So seven horses carry him, every day."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.35
+  },
+  {
+   "text": "But one winter, his horses grew exhausted and thirsty.",
+   "caption": [
+    "But one winter, his horses",
+    "grew exhausted and thirsty."
+   ],
+   "speed": 0.97,
+   "volume": 1.0,
+   "gap": 0.35
+  },
+  {
+   "text": "Surya's heart broke. But he could not stop.",
+   "caption": [
+    "Surya's heart broke.",
+    "But he could not stop."
+   ],
+   "speed": 0.97,
+   "volume": 1.0,
+   "gap": 0.25
+  },
+  {
+   "text": "Then, beside a quiet pond, he saw two donkeys.",
+   "caption": [
+    "Then, beside a quiet pond,",
+    "he saw two donkeys."
+   ],
+   "speed": 0.97,
+   "volume": 1.0,
+   "gap": 0.25
+  },
+  {
+   "text": "In Sanskrit, a donkey is called khar.",
+   "caption": [
+    "In Sanskrit, a donkey",
+    "is called khar."
+   ],
+   "speed": 0.97,
+   "volume": 1.0,
+   "gap": 0.3
+  },
+  {
+   "text": "So he yoked the khar, and let his horses drink and rest.",
+   "caption": [
+    "So he yoked the khar,",
+    "and let his horses drink and rest."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.4
+  },
+  {
+   "text": "But donkeys are slow...",
+   "caption": [
+    "But donkeys",
+    "are slow..."
+   ],
+   "speed": 0.85,
+   "volume": 0.75,
+   "gap": 0.45
+  },
+  {
+   "text": "For a whole month, the Sun crawled across the sky.",
+   "caption": [
+    "For a whole month,",
+    "the Sun crawled across the sky."
+   ],
+   "speed": 0.92,
+   "volume": 1.0,
+   "gap": 0.3
+  },
+  {
+   "text": "Many call it Kharmas. This year, from December sixteenth.",
+   "caption": [
+    "Many call it Kharmas.",
+    "This year, from 16 December."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.25
+  },
+  {
+   "text": "It begins as the Sun enters Dhanu, and ends at Makar Sankranti.",
+   "caption": [
+    "It begins as the Sun enters Dhanu,",
+    "and ends at Makar Sankranti."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.35
+  },
+  {
+   "text": "So many families pause weddings and griha pravesh,",
+   "caption": [
+    "So many families pause",
+    "weddings and griha pravesh,"
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "and turn to prayer and charity instead.",
+   "caption": [
+    "and turn to prayer",
+    "and charity instead."
+   ],
+   "speed": 0.97,
+   "volume": 1.0,
+   "gap": 0.4
+  },
+  {
+   "text": "At Sankranti, the horses return, and the Sun runs free again.",
+   "caption": [
+    "At Sankranti, the horses return,",
+    "and the Sun runs free again."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.3
+  },
+  {
+   "text": "Even the Sun stops... to let its horses rest.",
+   "caption": [
+    "Even the Sun stops...",
+    "to let its horses rest."
+   ],
+   "speed": 0.9,
+   "volume": 1.0,
+   "gap": 0.45
+  },
+  {
+   "text": "Send this to the friend who never takes a break.",
+   "caption": [
+    "Send this to the friend",
+    "who never takes a break."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.25
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "img": "surya",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.37,
+    0.74
+   ]
+  },
+  {
+   "line": 2,
+   "img": "horses",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ]
+  },
+  {
+   "line": 3,
+   "img": "horses",
+   "from": [
+    0.4,
+    0.42,
+    0.62
+   ],
+   "to": [
+    0.55,
+    0.4,
+    0.56
+   ],
+   "pout": [
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "line": 4,
+   "img": "tired",
+   "from": [
+    0.5,
+    0.45,
+    0.96
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.78
+   ],
+   "pin": [
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "line": 5,
+   "img": "tired",
+   "from": [
+    0.5,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.27,
+    0.5
+   ]
+  },
+  {
+   "line": 6,
+   "img": "pond",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.82
+   ],
+   "pout": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "line": 8,
+   "img": "yoke",
+   "from": [
+    0.5,
+    0.45,
+    0.96
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.78
+   ],
+   "pin": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "line": 9,
+   "img": "slow",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.48,
+    0.9
+   ]
+  },
+  {
+   "line": 10,
+   "img": "slow",
+   "from": [
+    0.5,
+    0.45,
+    0.86
+   ],
+   "to": [
+    0.45,
+    0.4,
+    0.66
+   ],
+   "impact": 1
+  },
+  {
+   "line": 12,
+   "img": "slow",
+   "from": [
+    0.3,
+    0.3,
+    0.6
+   ],
+   "to": [
+    0.25,
+    0.3,
+    0.52
+   ],
+   "pout": [
+    0.2,
+    0.3
+   ]
+  },
+  {
+   "line": 13,
+   "img": "puja",
+   "from": [
+    0.5,
+    0.45,
+    0.96
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.78
+   ],
+   "pin": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "line": 15,
+   "img": "dawn",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.8
+   ]
+  },
+  {
+   "line": 16,
+   "img": "dawn",
+   "from": [
+    0.5,
+    0.42,
+    0.62
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.52
+   ],
+   "pout": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "line": 17,
+   "img": "surya",
+   "from": [
+    0.5,
+    0.37,
+    0.74
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "pin": [
+    0.5,
+    0.24
+   ]
+  }
+ ],
+ "thumbnail": {
+  "at": 0.0,
+  "line1": "DONKEYS PULL",
+  "line2": "THE SUN?"
+ },
+ "youtube": {
+  "title": "Why weddings pause for a month: Kharmas, when donkeys pull the Sun #shorts",
+  "description": "For one month every year, legend says the Sun's chariot is pulled by donkeys.\n\nSurya can never stop his chariot. When his seven horses grew exhausted, he yoked two donkeys (khar) he found by a pond so the horses could drink and rest. The slow donkeys made the Sun's journey sluggish for a month: Kharmas.\n\nKharmas 2026-27: from 16 December 2026, when the Sun enters Dhanu (Sagittarius), to 14 January 2027, when it enters Makar (Makar Sankranti). Many families pause weddings and griha pravesh in this month, while worship and charity are encouraged.\n\nEven the Sun stops to let its horses rest.",
+  "hashtags": [
+   "#kharmas",
+   "#makarsankranti",
+   "#suryadev",
+   "#hindumythology",
+   "#indianculture"
+  ],
+  "title_hi": "खरमास में शादियाँ क्यों रुकती हैं? जब गधे खींचते हैं सूर्य का रथ #shorts",
+  "title_mr": "खरमासात लग्नं का थांबतात? जेव्हा गाढवं ओढतात सूर्याचा रथ #shorts"
+ },
+ "pinned_comment": "Kharmas this year: 16 Dec 2026 to 14 Jan 2027. Does your family pause weddings in this month, or not? Tell us your region 👇",
+ "sources": [
+  "Dates: Drik Panchang Sankranti 2026 (Dhanu Sankranti 16 Dec 2026, 10:29 IST); panchangbodh.com Kharmas 2026-27 (ends 14 Jan 2027, Sun enters Makara)",
+  "Legend of Surya's horses and the donkeys (khar): popular folk telling; framed as 'legend says' in script",
+  "Some calendars observe Makar Sankranti on 15 Jan 2027 (Sun enters Makara the night of 14 Jan)"
+ ]
+}

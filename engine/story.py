@@ -21,7 +21,7 @@ def setup(cfg, ch, br, tl, cfg_dir):
     CAPS = [caption_img(l['caption'], ch, br) for l in cfg['lines']]; WM = watermark(ch)
 
 def events():
-    ev = [('bell', 0.05)] + [('whoosh', T, 0) for T in PORTALS]
+    ev = [('bell', 0.05, 0)] + [('whoosh', T, 0) for T in PORTALS]
     if IMPACT is not None: ev.append(('boom', IMPACT, 0))
     return ev
 

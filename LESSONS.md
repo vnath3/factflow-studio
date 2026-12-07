@@ -1,4 +1,5 @@
 # Lessons (living list — add one line per review, newest on top)
+- 2026-12-07 Kharmas: story.events() bell lacked its 3rd field, so every chronicle build crashed in finish.sound; fixed. QA warns >58 s: aim voice <=57.5 s. No image access from the build box: draft with placeholders, then drop real PNGs into configs/chronicle/<slug>/ and rebuild.
 - 2026-12-07 Strategy: the ledger has no avg % viewed for any video, so the weekly review can't judge anything. Log 48h + 7d numbers (views, avg %, like %) for every upload.
 - 2026-12-07 Festival pegs: publish 1–2 days before the day. Check the India date (Drik/New Delhi); US-located pages show the day before.
 - 2026-12-07 Paper-fold: log-scale growth needs an auto-zoom (`scale` block) — refs fade in from the top; draw the destination (Moon) AFTER the bar or it hides. Counters spoken at line start: `dur` 0.2–0.3 + ease out. First draft ran 62 s — cut words, speed 1.0, gap 0.3.
