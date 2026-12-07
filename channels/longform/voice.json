@@ -1,0 +1,16 @@
+{
+ "provider": "elevenlabs",
+ "voice_id": "WX1FfGgFI6zq0VFtqCPu",
+ "name": "Tutor IN - Long-form Narrator",
+ "created": "2026-12-07",
+ "design_description": "Indian man, late 20s, clear natural urban Indian English accent. Mid-pitched, warm, slightly bright; close-mic studio sound. Explains like a sharp college tutor telling a story to a smart friend: confident, curious, sincere, never salesy. Measured pace (~145 wpm), crisp consonants. Stresses numbers, pauses before key points, lifts tone on questions. Conversational, natural, not announcer-like.",
+ "target_wpm": 145,
+ "delivery_rules": [
+  "Numbers written as spoken words in the narration file (e.g. 'twenty-four billion')",
+  "'...' before a reveal for a one-beat pause",
+  "Questions to the viewer end with '?' so the tone lifts",
+  "Short and long sentences mixed: about 1 in 4 sentences 8 words or fewer"
+ ],
+ "settings_start": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.3, "speed": 1.0},
+ "note": "Voice ID is not a secret. The API key lives only in the local .env on the production laptop."
+}
