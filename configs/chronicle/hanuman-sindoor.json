@@ -1,0 +1,465 @@
+{
+ "channel": "chronicle",
+ "slug": "hanuman-sindoor",
+ "name": "Hanuman_Sindoor_Story",
+ "images": {
+  "h1": "hanuman/h1.png",
+  "sita": "hanuman/sita.png",
+  "box": "hanuman/box.png",
+  "bal": "hanuman/bal.png",
+  "pour": "hanuman/pour.png",
+  "court": "hanuman/court.png",
+  "hug": "hanuman/hug.png",
+  "temple": "hanuman/temple.png"
+ },
+ "lines": [
+  {
+   "text": "Hanuman wasn't born orange.",
+   "caption": [
+    "Hanuman wasn't",
+    "born orange."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.25
+  },
+  {
+   "text": "He did this... to himself.",
+   "caption": [
+    "He did this...",
+    "to himself."
+   ],
+   "speed": 0.95,
+   "volume": 1.0,
+   "gap": 0.55
+  },
+  {
+   "text": "Legend says, one morning in Ayodhya,",
+   "caption": [
+    "Legend says,",
+    "one morning in Ayodhya,"
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.15
+  },
+  {
+   "text": "he saw Mother Sita at her mirror,",
+   "caption": [
+    "he saw Mother Sita",
+    "at her mirror,"
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "placing red sindoor in the parting of her hair.",
+   "caption": [
+    "placing red sindoor",
+    "in the parting of her hair."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.45
+  },
+  {
+   "text": "\"Why, Mother?\" he asked.",
+   "caption": [
+    "\"Why, Mother?\"",
+    "he asked."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.3
+  },
+  {
+   "text": "\"For Lord Ram,\" she smiled. \"It brings him a long life.\"",
+   "caption": [
+    "\"For Lord Ram,\" she smiled.",
+    "\"It brings him a long life.\""
+   ],
+   "speed": 0.97,
+   "volume": 1.0,
+   "gap": 0.5
+  },
+  {
+   "text": "Hanuman sat alone, and thought...",
+   "caption": [
+    "Hanuman sat alone,",
+    "and thought..."
+   ],
+   "speed": 0.95,
+   "volume": 1.0,
+   "gap": 0.45
+  },
+  {
+   "text": "If one pinch gives Ram a long life...",
+   "caption": [
+    "If one pinch gives Ram",
+    "a long life..."
+   ],
+   "speed": 0.9,
+   "volume": 1.0,
+   "gap": 0.35
+  },
+  {
+   "text": "what would a whole body do?",
+   "caption": [
+    "what would",
+    "a whole body do?"
+   ],
+   "speed": 0.82,
+   "volume": 0.72,
+   "gap": 0.7
+  },
+  {
+   "text": "So he covered himself in sindoor. Head to toe.",
+   "caption": [
+    "So he covered himself in sindoor.",
+    "Head to toe."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.45
+  },
+  {
+   "text": "He walked into the royal court, glowing.",
+   "caption": [
+    "He walked into the royal court,",
+    "glowing."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.2
+  },
+  {
+   "text": "Everyone laughed.",
+   "caption": [
+    "Everyone",
+    "laughed."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.35
+  },
+  {
+   "text": "But Ram didn't laugh.",
+   "caption": [
+    "But Ram",
+    "didn't laugh."
+   ],
+   "speed": 0.95,
+   "volume": 1.0,
+   "gap": 0.3
+  },
+  {
+   "text": "He hugged him, and blessed him:",
+   "caption": [
+    "He hugged him,",
+    "and blessed him:"
+   ],
+   "speed": 0.97,
+   "volume": 1.0,
+   "gap": 0.25
+  },
+  {
+   "text": "\"Whoever offers you sindoor will be dear to me.\"",
+   "caption": [
+    "\"Whoever offers you sindoor",
+    "will be dear to me.\""
+   ],
+   "speed": 0.95,
+   "volume": 1.0,
+   "gap": 0.5
+  },
+  {
+   "text": "That's why, every Tuesday and Saturday, his idols glow orange.",
+   "caption": [
+    "That's why, every Tuesday",
+    "and Saturday, his idols glow orange."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.45
+  },
+  {
+   "text": "Love doesn't measure. It overflows.",
+   "caption": [
+    "Love doesn't measure.",
+    "It overflows."
+   ],
+   "speed": 0.92,
+   "volume": 1.0,
+   "gap": 0.5
+  },
+  {
+   "text": "Send this to the friend who never does anything... halfway.",
+   "caption": [
+    "Send this to the friend who",
+    "never does anything... halfway."
+   ],
+   "speed": 1.0,
+   "volume": 1.0,
+   "gap": 0.3
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "img": "h1",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.37,
+    0.74
+   ]
+  },
+  {
+   "line": 2,
+   "img": "sita",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.53,
+    0.45,
+    0.82
+   ],
+   "pout": [
+    0.565,
+    0.56
+   ]
+  },
+  {
+   "line": 4,
+   "img": "box",
+   "from": [
+    0.5,
+    0.5,
+    0.96
+   ],
+   "to": [
+    0.5,
+    0.47,
+    0.78
+   ],
+   "pin": [
+    0.5,
+    0.47
+   ]
+  },
+  {
+   "line": 5,
+   "img": "sita",
+   "from": [
+    0.2,
+    0.28,
+    0.48
+   ],
+   "to": [
+    0.21,
+    0.26,
+    0.42
+   ]
+  },
+  {
+   "line": 6,
+   "img": "sita",
+   "from": [
+    0.55,
+    0.33,
+    0.56
+   ],
+   "to": [
+    0.55,
+    0.3,
+    0.48
+   ]
+  },
+  {
+   "line": 7,
+   "img": "bal",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.52,
+    0.44,
+    0.82
+   ]
+  },
+  {
+   "line": 8,
+   "img": "bal",
+   "from": [
+    0.55,
+    0.28,
+    0.62
+   ],
+   "to": [
+    0.58,
+    0.29,
+    0.5
+   ]
+  },
+  {
+   "line": 9,
+   "img": "bal",
+   "from": [
+    0.58,
+    0.29,
+    0.44
+   ],
+   "to": [
+    0.585,
+    0.295,
+    0.32
+   ],
+   "pout": [
+    0.585,
+    0.295
+   ]
+  },
+  {
+   "line": 10,
+   "img": "pour",
+   "from": [
+    0.5,
+    0.42,
+    0.92
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.78
+   ],
+   "pin": [
+    0.42,
+    0.22
+   ],
+   "impact": 1
+  },
+  {
+   "line": 11,
+   "img": "court",
+   "from": [
+    0.47,
+    0.47,
+    0.92
+   ],
+   "to": [
+    0.42,
+    0.42,
+    0.72
+   ]
+  },
+  {
+   "line": 13,
+   "img": "court",
+   "from": [
+    0.62,
+    0.2,
+    0.42
+   ],
+   "to": [
+    0.62,
+    0.2,
+    0.36
+   ]
+  },
+  {
+   "line": 14,
+   "img": "hug",
+   "from": [
+    0.5,
+    0.42,
+    0.96
+   ],
+   "to": [
+    0.48,
+    0.32,
+    0.72
+   ],
+   "pout": [
+    0.48,
+    0.28
+   ]
+  },
+  {
+   "line": 16,
+   "img": "temple",
+   "from": [
+    0.5,
+    0.36,
+    0.82
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.66
+   ],
+   "pin": [
+    0.5,
+    0.2
+   ]
+  },
+  {
+   "line": 17,
+   "img": "temple",
+   "from": [
+    0.5,
+    0.2,
+    0.48
+   ],
+   "to": [
+    0.5,
+    0.17,
+    0.42
+   ],
+   "pout": [
+    0.5,
+    0.12
+   ]
+  },
+  {
+   "line": 18,
+   "img": "h1",
+   "from": [
+    0.5,
+    0.37,
+    0.74
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "pin": [
+    0.5,
+    0.24
+   ]
+  }
+ ],
+ "thumbnail": {
+  "at": 0.0,
+  "line1": "WHY IS HANUMAN",
+  "line2": "ORANGE?"
+ },
+ "youtube": {
+  "title": "Why is Hanuman orange? The sindoor story #shorts",
+  "hashtags": [
+   "#hanuman",
+   "#ramayana",
+   "#sindoor"
+  ]
+ }
+}
