@@ -1242,6 +1242,90 @@ def chime(sr=48000):
     return out / np.abs(out).max() * 0.18
 
 
+# ---------------------------------------------------------------- music
+KIT = ROOT / "assets" / "sound"   # shared sound kit: kit.json + sfx/ beds/ ambience/ (see longform/soundkit.py)
+
+
+def kit_item(key):
+    """'curious' -> that bed's default (kit.json default_beds); 'BED_curious_2' or 'SFX_ding_v1' -> that item."""
+    kit = json.loads((KIT / "kit.json").read_text(encoding="utf-8"))
+    name = kit.get("default_beds", {}).get(key, key)
+    for x in kit["items"]:
+        if x["name"] == name:
+            return KIT / x["file"]
+    sys.exit(f"sound {key!r} not in assets/sound/kit.json (beds: {', '.join(kit.get('default_beds', {}))})")
+
+
+def load_track(key, sr=48000):
+    src = kit_item(key)
+    if not src.exists():
+        sys.exit(f"sound file missing: {src}")
+    wav = OUT / "cache" / "music" / f"{src.stem}.wav"
+    if not wav.exists() or wav.stat().st_mtime < src.stat().st_mtime:
+        wav.parent.mkdir(parents=True, exist_ok=True)
+        run([FFMPEG, "-nostdin", "-y", "-i", str(src), "-ac", "1", "-ar", str(sr), str(wav)])
+    a, _ = sf.read(wav)
+    return a
+
+
+def loop_to(tr, n, sr=48000):
+    """Repeat a track to n samples with a 1 s crossfade at each seam."""
+    if len(tr) >= n:
+        return tr[:n].copy()
+    xf = int(1.0 * sr); out = tr.copy()
+    while len(out) < n:
+        f = np.linspace(0, 1, xf)
+        out[-xf:] = out[-xf:] * (1 - f) + tr[:xf] * f
+        out = np.concatenate([out, tr[xf:]])
+    return out[:n]
+
+
+def music_bed(cues, total, sr=48000, xfade=2.5):
+    """cues: [(sample, mood or None)] sorted. Each mood plays until the next cue; moods crossfade."""
+    bed = np.zeros(total)
+    xf = int(xfade * sr)
+    rms_target = 0.1
+    for i, (start, key) in enumerate(cues):
+        end = cues[i + 1][0] if i + 1 < len(cues) else total
+        if not key or end <= start:
+            continue
+        a = max(0, start - xf // 2)
+        b = min(total, end + xf // 2)
+        tr = load_track(key, sr)
+        tr = tr / (np.sqrt(np.mean(tr ** 2)) + 1e-9) * rms_target
+        seg = loop_to(tr, b - a, sr)
+        env = np.ones(len(seg))
+        k = min(xf, len(seg) // 2)
+        if a > 0:
+            env[:k] = np.linspace(0, 1, k)
+        if b < total:
+            env[-k:] = np.linspace(1, 0, k)
+        bed[a:b] += seg * env
+    return bed
+
+
+def moving_avg(x, n):
+    """Centred moving average via cumulative sum (O(N); np.convolve is O(N*n) and far too slow here)."""
+    n = max(1, int(n))
+    c = np.cumsum(np.pad(x, (n // 2 + 1, n - n // 2), mode="edge"))
+    return (c[n:] - c[:-n])[: len(x)] / n
+
+
+def duck_mix(voice, bed, sr=48000, level_db=-15.0, duck_db=-8.0):
+    """Music sits level_db below the voice's speaking level, and a further duck_db while the voice speaks."""
+    if not bed.any():
+        return voice
+    win = int(0.05 * sr)
+    env = np.sqrt(np.maximum(moving_avg(voice ** 2, win), 0))
+    speaking = env > 0.02
+    v_rms = np.sqrt(np.mean(voice[speaking] ** 2)) if speaking.any() else 0.1
+    target = np.where(speaking, 10 ** (duck_db / 20), 1.0)
+    sm = int(0.35 * sr)
+    gain = moving_avg(target, sm)
+    base = v_rms * 10 ** (level_db / 20) / 0.1   # bed RMS is 0.1
+    return voice + bed * base * gain
+
+
 def section_audio(sec, voice_wav, nframes, sr=48000):
     v, vsr = sf.read(voice_wav)
     assert vsr == sr
@@ -1318,7 +1402,9 @@ def build_section(sec, out, stock, mode, reuse_voice, prefix, reuse_render=False
             else:
                 thumbs.append((f"{prefix}{k:02d} {sh['type']}", g.frame(dur - 0.1)))
     audio = None if mode != "build" else section_audio(sec, voice_wav, sum(frames))
-    return clips, audio, thumbs, credits, sum(frames)
+    sr = 48000
+    cues = [(0, sec.get("music"))] + [(int(clock.t(c["at"]) * sr), c["mood"]) for c in sec.get("music_cues", [])]
+    return clips, audio, thumbs, credits, sum(frames), cues
 
 
 def contact_sheet(thumbs, path):
@@ -1361,24 +1447,32 @@ def build(cfg_path, mode, reuse_voice, only=None, reuse_render=False):
     sections = cfg.get("sections") or [cfg]
     out = OUT / cfg["slug"]; out.mkdir(parents=True, exist_ok=True)
     stock = Stock(OUT / "cache" / "broll")
-    clips, audio, thumbs, credits = [], [], [], []
+    clips, audio, thumbs, credits, music_cues = [], [], [], [], []
     t_acc = 0
     for si, sec in enumerate(sections):
         name = sec.get("name", f"s{si}")
         if only and name not in only:
             continue
-        c, a, th, cr, nf = build_section(sec, out / f"{si:02d}_{name}", stock, mode, reuse_voice, f"[{name}]", reuse_render)
+        c, a, th, cr, nf, cues = build_section(sec, out / f"{si:02d}_{name}", stock, mode, reuse_voice, f"[{name}]", reuse_render)
         print(f"[{name}] {nf / FPS:.1f}s, starts at {int(t_acc / FPS // 60)}:{t_acc / FPS % 60:04.1f}")
         t_acc += nf
         clips += c; thumbs += th; credits += cr
         if a is not None:
+            off = sum(len(x) for x in audio)
+            music_cues += [(off + s_, k_) for s_, k_ in cues]
             audio.append(a)
     (out / "credits.json").write_text(json.dumps(credits, indent=1), encoding="utf-8")
     print(f"total {int(t_acc / FPS // 60)}:{t_acc / FPS % 60:04.1f}")
     if mode != "build":
         contact_sheet(thumbs, out / ("sheet_dry.jpg" if mode == "dry" else "sheet.jpg"))
         return
-    finish(out, cfg["slug"], clips, np.concatenate(audio))
+    voice = np.concatenate(audio)
+    mcfg = cfg.get("music_mix", {})
+    if any(k for _, k in music_cues) and not mcfg.get("off"):
+        bed = music_bed(music_cues, len(voice), xfade=mcfg.get("xfade", 2.5))
+        voice = duck_mix(voice, bed, level_db=mcfg.get("level_db", -15.0), duck_db=mcfg.get("duck_db", -8.0))
+        print("music: " + ", ".join(f"{int(s_ / 48000 // 60)}:{s_ / 48000 % 60:04.1f} {k_}" for s_, k_ in music_cues if k_))
+    finish(out, cfg["slug"], clips, voice)
 
 
 if __name__ == "__main__":

@@ -196,7 +196,8 @@
      ],
      "go_mark": "Let's start"
     }
-   ]
+   ],
+   "music": "tension"
   },
   {
    "name": "ch1",
@@ -501,6 +502,13 @@
      ],
      "bg": "navy"
     }
+   ],
+   "music": "curious",
+   "music_cues": [
+    {
+     "at": "So the government covers roughly",
+     "mood": "tension"
+    }
    ]
   },
   {
@@ -773,7 +781,8 @@
      ],
      "strike_mark": "Which raises"
     }
-   ]
+   ],
+   "music": "tension"
   },
   {
    "name": "ch3",
@@ -1018,6 +1027,17 @@
       "stock exchange trading screen",
       "financial charts screen"
      ]
+    }
+   ],
+   "music": "tension",
+   "music_cues": [
+    {
+     "at": "There has been some progress",
+     "mood": "uplift"
+    },
+    {
+     "at": "Which is a problem for exactly",
+     "mood": "tension"
     }
    ]
   },
@@ -1269,6 +1289,13 @@
      ],
      "bg": "paper"
     }
+   ],
+   "music": "curious",
+   "music_cues": [
+    {
+     "at": "Which brings us back",
+     "mood": "tension"
+    }
    ]
   },
   {
@@ -1413,7 +1440,23 @@
      "at": "This video is not",
      "subscribe_mark": "subscribe"
     }
+   ],
+   "music": "tension",
+   "music_cues": [
+    {
+     "at": "U-P-I is one of the most",
+     "mood": "uplift"
+    },
+    {
+     "at": "So here's my question",
+     "mood": "outro"
+    }
    ]
   }
- ]
+ ],
+ "music_mix": {
+  "level_db": -15.0,
+  "duck_db": -8.0,
+  "xfade": 2.5
+ }
 }
