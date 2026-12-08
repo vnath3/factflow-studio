@@ -1,9 +1,71 @@
 {
- "approved": "2026-12-07",
- "frame": [1920, 1080],
- "fonts": {"headline": "InterDisplay-Bold", "subhead": "InterDisplay-Medium", "label": "Inter-SemiBold", "body": "Inter-Medium", "quote_mark": "DejaVuSerif-Bold"},
- "colors": {"paper": [250,247,241], "ink": [22,28,38], "grey": [110,118,130], "line": [226,222,214], "navy": [14,26,43], "saffron": [242,140,40], "red": [214,69,69], "teal": [30,150,140], "highlight": [253,221,180]},
+ "approved": "2026-12-08 (Know Your Desh brand restyle)",
+ "frame": [
+  1920,
+  1080
+ ],
+ "fonts": {
+  "headline": "Baloo2-Variable.ttf:ExtraBold",
+  "subhead": "InterDisplay-Medium.otf",
+  "label": "Inter-SemiBold.otf",
+  "body": "InterDisplay-Medium.otf",
+  "hand": "Kalam-Bold.ttf",
+  "quote_mark": "DejaVuSerif-Bold"
+ },
+ "colors": {
+  "paper": [
+   255,
+   248,
+   236
+  ],
+  "ink": [
+   20,
+   33,
+   61
+  ],
+  "grey": [
+   110,
+   118,
+   130
+  ],
+  "line": [
+   236,
+   226,
+   208
+  ],
+  "navy": [
+   20,
+   33,
+   61
+  ],
+  "saffron": [
+   255,
+   182,
+   39
+  ],
+  "red": [
+   214,
+   69,
+   69
+  ],
+  "teal": [
+   30,
+   150,
+   140
+  ],
+  "highlight": [
+   255,
+   226,
+   150
+  ],
+  "saffron_ink": [
+   194,
+   65,
+   12
+  ]
+ },
  "rules": [
+  "Brand: Know Your Desh. Baloo 2 for titles, Inter for small print, Kalam for handwritten side comments; Marigold fills and text on navy, Masala for highlighted text on Chai Paper",
   "Proof frames (charts, quote cards) on paper; chapter titles on navy with QR-dot texture and a 5-segment progress bar",
   "Headline states the finding, not the topic; subtitle gives measure and units",
   "Saffron = our main data, navy = comparison, red only for problems or gaps",
@@ -11,5 +73,10 @@
   "Quote cards: only the source's own words inside quote marks; context goes above the card",
   "Motion: bars grow as the number is spoken; highlight sweeps across the key phrase; progress bar fills"
  ],
- "references": ["Style_1_Chart.png", "Style_2_Quote_Card.png", "Style_3_Chapter_Title.png"]
+ "references": [
+  "Style_1_Chart.png",
+  "Style_2_Quote_Card.png",
+  "Style_3_Chapter_Title.png"
+ ],
+ "brand": "knowyourdesh"
 }

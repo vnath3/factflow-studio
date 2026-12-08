@@ -2,6 +2,7 @@
  "slug": "upi-was-never-free",
  "title": "UPI Was Never Free",
  "voice": "tutor_in",
+ "brand": "knowyourdesh",
  "script": "longform/scripts/upi-was-never-free.md",
  "sections": [
   {
@@ -199,6 +200,10 @@
     }
    ],
    "music": "tension"
+  },
+  {
+   "name": "intro",
+   "type": "brand_intro"
   },
   {
    "name": "ch1",
@@ -1434,12 +1439,14 @@
        "mark": "Tell me in"
       }
      ],
-     "bg": "paper"
+     "bg": "paper",
+     "badge": "comment"
     },
     {
      "type": "end",
      "at": "This video is not",
-     "subscribe_mark": "subscribe"
+     "subscribe_mark": "subscribe",
+     "note": "This video is not investment advice."
     }
    ],
    "music": "tension",

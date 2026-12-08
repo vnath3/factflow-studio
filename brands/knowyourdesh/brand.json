@@ -1,0 +1,92 @@
+{
+ "name": "Know Your Desh",
+ "short": "KYD",
+ "handle": "@knowyourdesh",
+ "url": "https://www.youtube.com/@knowyourdesh",
+ "subscribe_url": "https://www.youtube.com/@knowyourdesh?sub_confirmation=1",
+ "tagline": "Trending India, explained like a friend would.",
+ "signoff": "pata hai?",
+ "promise": "Every video answers: what happened, why it matters to you, the one fact most people miss.",
+ "colors": {
+  "yellow": [
+   255,
+   182,
+   39
+  ],
+  "navy": [
+   20,
+   33,
+   61
+  ],
+  "cream": [
+   255,
+   248,
+   236
+  ],
+  "masala": [
+   194,
+   65,
+   12
+  ],
+  "_names": "Marigold #FFB627 (main), Desh Navy #14213D (text), Chai Paper #FFF8EC (ground), Masala #C2410C (handwritten scribbles)"
+ },
+ "assets": {
+  "logo_bubble": "logo_bubble.png",
+  "logo_bubble_inverse": "logo_bubble_inverse.png",
+  "logo_knockout": "logo_knockout.png",
+  "logo_square": "logo_square.png",
+  "wordmark": "wordmark.png",
+  "tagline": "tagline.png",
+  "signoff": "pata_hai.png",
+  "signoff_yellow": "pata_hai_yellow.png",
+  "endcard_title": "endcard_title.png",
+  "follow_next": "follow_next.png",
+  "_source": "Cut from the official brand kit (Brand sheet.png, YouTube banner 2560x1440.png, Profile picture 800x800.png), 2026-12-08. Originals in brands/knowyourdesh/kit/."
+ },
+ "longform": {
+  "intro": {
+   "after_section": "hook",
+   "duration": 3.6,
+   "sound": "STING_chapter_v1"
+  },
+  "watermark": {
+   "corner": "bottom-right",
+   "height": 70,
+   "opacity": 0.55,
+   "hide_on": [
+    "chapter",
+    "end",
+    "brand_intro"
+   ]
+  },
+  "subscribe_pop": {
+   "duration": 4.5,
+   "sound": "SFX_pop_v1",
+   "text": "Subscribe",
+   "sub": "@knowyourdesh"
+  },
+  "end_screen": {
+   "title": "Now you know your desh.",
+   "follow": "follow for the next one →",
+   "cta": "Subscribe for a new explainer every week"
+  },
+  "comment_prompt": "Tell us in the comments"
+ },
+ "upload": {
+  "footer": "🔔 Subscribe: https://www.youtube.com/@knowyourdesh?sub_confirmation=1\n💬 Got a \"but why?\" question about India? Drop it in the comments.\n📩 Business & collaborations: helpflowgridlabs@gmail.com\n🌐 https://flowgridlabs.com/",
+  "category": "Education",
+  "audience": "No, it's not made for kids",
+  "language": "English"
+ },
+ "fonts": {
+  "titles": "Baloo 2",
+  "side_comments": "Kalam",
+  "small_print": "Inter",
+  "_note": "Baloo 2 and Kalam have Devanagari for Hindi/Marathi channels later"
+ },
+ "voice_rules": {
+  "hooks": "every hook is a question a friend would ask you over chai",
+  "say": "So you paid GST on your chai. Ever wondered where that money actually goes?",
+  "not": "The Goods and Services Tax is an indirect tax levied on supply."
+ }
+}

@@ -96,6 +96,21 @@ Commit `configs/<slug>.json` and any `LESSONS.md` line. Never commit `.env` or `
 - Wording change in one section → delete that section's `voice.mp3` + `alignment.json`, rebuild with `--reuse-voice --reuse-render` (only that section is re-voiced; it costs that section's characters).
 - Visual change only → edit the shot, rebuild with `--reuse-voice` (free). Delete the shot's clip in `out/<slug>/NN_<section>/shots/` or drop `--reuse-render`.
 
+## Brand (channel look, CTAs)
+A config sets `"brand": "knowyourdesh"` → `brands/knowyourdesh/brand.json` (colours, fonts, voice rules, CTA text, upload footer)
+plus artwork cut from the official kit (`brands/knowyourdesh/kit/`: brand sheet, banner, profile picture).
+With a brand set, the build adds:
+- **Intro sting** (`{"name": "intro", "type": "brand_intro"}` as a section, after the hook): logo pop, wordmark, tagline, "pata hai?", fade to navy; sting sound.
+  Section folders are numbered without the intro, so adding one never re-voices anything.
+- **Corner watermark** (bottom-right, 55%), hidden on chapter cards, intro and end card.
+- **Subscribe pop**: lower-third over the first footage shot after a third of the video (override: `"subscribe_pop": {"time": 245}`, or `false`).
+- **Comment card**: `"badge": "comment"` on a `text` shot puts the logo above a viewer question.
+- **End card** (`type: end`): brand-sheet sign-off, Subscribe pill, empty right half for YouTube end-screen elements (add them in YouTube Studio).
+- **Chapter sting** on every chapter card (`"auto_sfx": false` on a section turns it off); any section can add `"sfx": [{"at": phrase, "sound": "SFX_whoosh_v1", "db": -6}]`.
+The overlay pass re-encodes the joined video once (~10 min for 12 min of video).
+Fonts: Baloo 2 (titles), Inter (small print), Kalam (handwritten notes); colours in `style/style.json` follow the brand sheet.
+Text on Marigold is always navy; Marigold text on Chai Paper is switched to Masala automatically (readability).
+
 ## Voices
 `voice.json` lists the narrators; a config picks one with `"voice": "<key>"` (default: `gaurav`).
 | Key | Voice | Use |

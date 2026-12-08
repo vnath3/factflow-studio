@@ -1,4 +1,6 @@
 # Long-form lessons (newest on top, one line each)
+- 2026-12-08 Brand restyle: Marigold (#FFB627) is unreadable as text on Chai Paper and white text on Marigold fails too; fade_text swaps to Masala, labels on Marigold fills use navy. Check every chart after a palette change.
+- 2026-12-08 Inserting a section shifts folder numbers and would re-voice everything (credits!). Folder numbers now skip the brand intro; never renumber section folders.
 - 2026-12-08 Pixabay Music: many tracks are "Content ID Registered" (YouTube may auto-claim). Check the track page and record `content_id` in kit.json. ElevenLabs Sound Effects needs duration_seconds >= 0.5.
 - 2026-12-08 Music ducking: never `np.convolve` a long window over a full-length track (34M samples × 17k window ran for minutes); use the cumulative-sum `moving_avg`.
 - 2026-12-08 ElevenLabs free tier = 10,000 credits/month; a 12-min video needs ~12,000. Check before Step 5; the build stops cleanly on `quota_exceeded` and `--reuse-voice` keeps what was already voiced.
