@@ -269,15 +269,18 @@ def render_broll(src, dur, dst, seed, overlay=None):
 
 # ---------------------------------------------------------------- drawing helpers
 FONT_DIR = ROOT / "assets" / "fonts"
-FONT_FILES = {"headline": "InterDisplay-Bold.otf", "subhead": "InterDisplay-Medium.otf",
-              "label": "Inter-SemiBold.otf", "body": "InterDisplay-Medium.otf"}
+FONT_FILES = {k: v for k, v in STYLE["fonts"].items() if k != "quote_mark"}   # "file.ttf:Variation" for variable fonts
 _fonts = {}
 
 
 def F(kind, size):
     key = (kind, size)
     if key not in _fonts:
-        _fonts[key] = ImageFont.truetype(str(FONT_DIR / FONT_FILES[kind]), size)
+        fn, _, var = FONT_FILES[kind].partition(":")
+        f = ImageFont.truetype(str(FONT_DIR / fn), size)
+        if var:
+            f.set_variation_by_name(var)
+        _fonts[key] = f
     return _fonts[key]
 
 
@@ -299,6 +302,8 @@ def mix(a, b, k):
 
 
 def fade_text(d, xy, s, font, color, bg, a, rise=18, anchor="ls"):
+    if color == C["saffron"] and sum(bg) > 600:   # marigold is unreadable as text on Chai Paper
+        color = C["saffron_ink"]
     if a <= 0:
         return
     x, y = xy
@@ -359,7 +364,7 @@ class BigNumber(G):
         img = Image.new("RGB", (W, H), C["paper"]); d = ImageDraw.Draw(img)
         a = ramp(t, 0.0, 0.35)
         f = F("headline", 300)
-        d.text((W / 2, 470 + (1 - a) * 30), sh["number"], font=f, fill=mix(C["paper"], C["saffron"], a), anchor="ms")
+        d.text((W / 2, 470 + (1 - a) * 30), sh["number"], font=f, fill=mix(C["paper"], C["saffron_ink"], a), anchor="ms")
         fade_text(d, (W / 2, 570), sh["label"], F("subhead", 64), C["ink"], C["paper"], ramp(t, 0.15), anchor="ms")
         fl = F("subhead", 56)
         parts = [p[1] for p in sh["lines"]]
@@ -386,7 +391,7 @@ class Counter(G):
         fbig = F("headline", 230)
         s = f"{sh['value'] * k:.2f}"
         a = ramp(t, 0.2, 0.3)
-        d.text((160, 640), s, font=fbig, fill=mix(C["paper"], C["saffron"], a), anchor="ls")
+        d.text((160, 640), s, font=fbig, fill=mix(C["paper"], C["saffron_ink"], a), anchor="ls")
         xw = 160 + fbig.getlength(f"{sh['value']:.2f}") + 24
         fade_text(d, (xw, 640), sh["unit"], F("headline", 90), C["ink"], C["paper"], a, anchor="ls")
         fade_text(d, (164, 710), "UPI payments in one month", F("label", 36), C["grey"], C["paper"], a, anchor="ls")
@@ -738,6 +743,8 @@ class Text(G):
                 y += h * 0.32 + hs[li + 1] * 1.0
         if sh.get("source"):
             d.text((160, 1035), sh["source"], font=F("subhead", 26), fill=mix(bg, (110, 125, 148) if navy else C["grey"], ramp(t, 0.3)), anchor="ls")
+        if sh.get("badge") and BRAND:   # channel speech bubble above a viewer question (comment prompt)
+            paste(img, bimg("logo_bubble", h=120), W / 2, 150, scale=pop(t, 0.05, 0.5), anchor="mm")
         return img
 
 
@@ -807,7 +814,7 @@ class Flow(G):
             fill = mix(C["white"], C["saffron"] if cur else C["navy"], k)
             d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], radius=20, fill=mix(C["paper"], fill, a),
                                 outline=mix(C["paper"], C["line"], a), width=3)
-            tc = mix(C["ink"], C["white"], k)
+            tc = mix(C["ink"], C["navy"] if cur else C["white"], k)
             lines = wrap(s["t"], fl, bw - 30)
             yy = y0 + bh / 2 - (len(lines) - 1) * 21 + 11
             for ln in lines:
@@ -879,7 +886,7 @@ class Funnel(G):
             y = top + i * (hh + gap) + (1 - k) * 20
             col = C["saffron"] if i == 0 else C["navy"]
             d.polygon([(960 - wa / 2, y), (960 + wa / 2, y), (960 + wb / 2, y + hh), (960 - wb / 2, y + hh)], fill=mix(C["paper"], col, k))
-            d.text((960, y + hh / 2 + 14), s["t"], font=F("label", 40 if i else 36), fill=mix(C["paper"], C["white"], k), anchor="ms")
+            d.text((960, y + hh / 2 + 14), s["t"], font=F("label", 40 if i else 36), fill=mix(C["paper"], C["navy"] if i == 0 else C["white"], k), anchor="ms")
         return img
 
 
@@ -905,7 +912,7 @@ class Tree(G):
             if k2 > 0:
                 fill = C["saffron"] if hot else C["teal"]
                 d.rounded_rectangle([1210, y, 1760, y + 112], radius=18, fill=mix(C["paper"], fill, k2))
-                d.text((1240, y + 74), r["a"], font=F("headline", 48), fill=mix(C["paper"], C["white"], k2), anchor="ls")
+                d.text((1240, y + 74), r["a"], font=F("headline", 48), fill=mix(C["paper"], C["navy"] if hot else C["white"], k2), anchor="ls")
         return img
 
 
@@ -970,7 +977,7 @@ class ShareCols(G):
                 if h >= 1:
                     d.rectangle([x0, yb - h, x0 + cw, yb - 1], fill=C[col])
                 if k > 0.9 and lab:
-                    d.text((x0 + cw / 2, yb - h / 2 + 12), lab, font=F("label", 30), fill=mix(C[col], C["white"], ramp(t, ti + 0.8)), anchor="ms")
+                    d.text((x0 + cw / 2, yb - h / 2 + 12), lab, font=F("label", 30), fill=mix(C[col], C["navy"] if col == "saffron" else C["white"], ramp(t, ti + 0.8)), anchor="ms")
                 yb -= h; tot += v
                 if col != "saffron":
                     pass
@@ -1139,7 +1146,7 @@ class Scenarios(G):
             on = i == cur
             d.rounded_rectangle([x0, y0, x0 + cw, y0 + 640], radius=24, fill=mix(C["paper"], C["white"], k),
                                 outline=mix(C["paper"], C["saffron"] if on else C["line"], k), width=5 if on else 3)
-            d.text((x0 + 44, y0 + 150), c["letter"], font=F("headline", 130), fill=mix(C["white"], C["saffron"] if on else C["grey"], k), anchor="ls")
+            d.text((x0 + 44, y0 + 150), c["letter"], font=F("headline", 130), fill=mix(C["white"], C["saffron_ink"] if on else C["grey"], k), anchor="ls")
             yy = y0 + 240
             for ln in wrap(c["title"], F("headline", 46), cw - 88):
                 d.text((x0 + 44, yy), ln, font=F("headline", 46), fill=mix(C["white"], C["ink"], k), anchor="ls"); yy += 56
@@ -1201,11 +1208,126 @@ class EndScreen(G):
         return img
 
 
+# ---------------------------------------------------------------- brand (brands/<key>/brand.json, config "brand")
+BRAND, BRAND_DIR, _BIMG = None, None, {}
+
+
+def use_brand(key):
+    global BRAND, BRAND_DIR
+    if not key:
+        return
+    BRAND_DIR = ROOT / "brands" / key
+    BRAND = json.loads((BRAND_DIR / "brand.json").read_text(encoding="utf-8"))
+    print(f"brand: {BRAND['name']}")
+
+
+def bimg(name, h=None, w=None):
+    """Brand artwork (RGBA), scaled to height h or width w; cached."""
+    k = (name, h, w)
+    if k not in _BIMG:
+        im = Image.open(BRAND_DIR / BRAND["assets"][name]).convert("RGBA")
+        if h or w:
+            s = h / im.height if h else w / im.width
+            im = im.resize((max(1, round(im.width * s)), max(1, round(im.height * s))), Image.LANCZOS)
+        _BIMG[k] = im
+    return _BIMG[k]
+
+
+def paste(img, art, x, y, alpha=1.0, scale=1.0, anchor="lt"):
+    """Paste RGBA art with opacity and scale; anchor 'lt' (left-top) or 'mm' (centre)."""
+    if alpha <= 0 or scale <= 0.01:
+        return
+    if scale != 1.0:
+        art = art.resize((max(1, round(art.width * scale)), max(1, round(art.height * scale))), Image.LANCZOS)
+    if alpha < 1.0:
+        art = art.copy(); art.putalpha(art.getchannel("A").point(lambda v: int(v * alpha)))
+    if anchor == "mm":
+        x, y = x - art.width / 2, y - art.height / 2
+    img.paste(art, (round(x), round(y)), art)
+
+
+def pop(t, t0, d=0.5):
+    """0 -> 1 with a small overshoot (back-out easing)."""
+    x = clamp((t - t0) / d)
+    s = 1.70158
+    return 1 + (s + 1) * (x - 1) ** 3 + s * (x - 1) ** 2 if x > 0 else 0.0
+
+
+class BrandIntro(G):
+    """3-4 s channel sting on brand yellow: bubble pops, wordmark slides, tagline, 'pata hai?', fade to navy."""
+
+    def frame(self, t):
+        Y, N = tuple(BRAND["colors"]["yellow"]), tuple(BRAND["colors"]["navy"])
+        img = Image.new("RGB", (W, H), Y)
+        bub, wm, tag, so = bimg("logo_bubble", h=300), bimg("wordmark", w=900), bimg("tagline", w=880), bimg("signoff", h=78)
+        x0 = (W - (bub.width + 60 + wm.width)) / 2
+        paste(img, bub, x0 + bub.width / 2, 520, scale=pop(t, 0.05, 0.55), anchor="mm")
+        k = ease(clamp((t - 0.35) / 0.5))
+        paste(img, wm, x0 + bub.width + 60 + (1 - k) * 120, 395, alpha=k)
+        paste(img, tag, x0 + bub.width + 64, 520, alpha=ramp(t, 0.9, 0.4))
+        paste(img, so, x0 + bub.width + 64, 600, alpha=ramp(t, 1.45, 0.3), scale=0.9 + 0.1 * pop(t, 1.45, 0.4))
+        f = ramp(t, self.dur - 0.45, 0.45)
+        return Image.blend(img, Image.new("RGB", (W, H), C["navy"]), f) if f > 0 else img
+
+
+class BrandEnd(G):
+    """End card from the brand sheet: Chai Paper, logo, 'Now you know your desh.', 'follow for the next one ->' (Masala),
+    navy Subscribe pill. Right side: faint slots where YouTube's end-screen elements (subscribe + video) are placed."""
+
+    def frame(self, t):
+        sh, b = self.sh, BRAND["longform"]["end_screen"]
+        Y, N, CR = (tuple(BRAND["colors"][k]) for k in ("yellow", "navy", "cream"))
+        img = Image.new("RGB", (W, H), CR); d = ImageDraw.Draw(img)
+        a = ramp(t, 0.1, 0.5)
+        paste(img, bimg("logo_bubble", h=170), 140, 120, scale=pop(t, 0.05, 0.5))
+        paste(img, bimg("endcard_title", w=640), 140, 340, alpha=ramp(t, 0.25, 0.45))
+        paste(img, bimg("follow_next", w=520), 144, 545, alpha=ramp(t, 0.6, 0.4))
+        if sh.get("note"):
+            fade_text(d, (140, 1010), sh["note"], F("subhead", 28), C["grey"], CR, ramp(t, 0.4, 0.5))
+        k = ramp(t, self.T(sh.get("subscribe_mark"), 0.8), 0.4)
+        if k > 0:
+            d.rounded_rectangle([140, 660, 640, 760], radius=50, fill=mix(CR, N, k))
+            d.text((390, 727), "SUBSCRIBE", font=F("headline", 46), fill=mix(CR, Y, k), anchor="ms")
+            d.text((140, 820), b["cta"], font=F("subhead", 32), fill=mix(CR, N, k))
+            d.text((140, 865), BRAND["handle"], font=F("label", 32), fill=mix(CR, N, k))
+        ga = a * 0.25   # placeholders for YouTube's end-screen elements (added in YouTube Studio)
+        cx, cy, r = 1190, 330, 150
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=mix(CR, N, ga), width=5)
+        x0, y0, w = 1000, 560, 760
+        d.rounded_rectangle([x0, y0, x0 + w, y0 + w * 9 / 16], radius=18, outline=mix(CR, N, ga), width=5)
+        return img
+
+
+def sub_pop_frames(dur, fps=FPS):
+    """RGBA lower-third: navy pill with the logo, 'Subscribe' + handle; slides up, holds, slides down."""
+    b = BRAND["longform"]["subscribe_pop"]
+    Y, N, CR = tuple(BRAND["colors"]["yellow"]), tuple(BRAND["colors"]["navy"]), tuple(BRAND["colors"]["cream"])
+    pw, ph = 600, 132
+    logo = bimg("logo_bubble_inverse", h=88)
+    frames = []
+    for i in range(round(dur * fps)):
+        t = i / fps
+        im = Image.new("RGBA", (pw + 40, ph + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        k_in, k_out = pop(t, 0.0, 0.45), ease(clamp((t - (dur - 0.4)) / 0.4))
+        dy = (1 - k_in) * 140 + k_out * 140
+        al = clamp(k_in * 1.2) * (1 - k_out)
+        if al > 0:
+            layer = Image.new("RGBA", im.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(layer)
+            ld.rounded_rectangle([20, 20 + dy, 20 + pw, 20 + ph + dy], radius=ph // 2, fill=N + (255,))
+            layer.paste(logo, (44, round(38 + dy)), logo)
+            ld.text((44 + logo.width + 24, 20 + ph / 2 + dy - 6), b["text"], font=F("headline", 50), fill=Y + (255,), anchor="ls")
+            ld.text((44 + logo.width + 26, 20 + ph / 2 + dy + 40), b["sub"], font=F("label", 30), fill=CR + (255,), anchor="ls")
+            layer.putalpha(layer.getchannel("A").point(lambda v: int(v * al)))
+            im = Image.alpha_composite(im, layer)
+        frames.append(im)
+    return frames
+
+
 GRAPHICS = {"big_number": BigNumber, "counter": Counter, "bars": Bars, "deadline": Deadline,
             "donut": Donut, "fact_card": FactCard, "questions": Questions, "chapter": Chapter, "text": Text,
             "line": Line, "flow": Flow, "loop": Loop, "funnel": Funnel, "tree": Tree, "timeline": Timeline,
             "share_cols": ShareCols, "meter": Meter, "stats": Stats, "table": Table, "network": Network,
-            "scenarios": Scenarios, "calc": Calc, "end": EndScreen}
+            "scenarios": Scenarios, "calc": Calc, "end": EndScreen, "brand_intro": BrandIntro}
 
 
 def shot_marks(sh, clock, idx, t0):
@@ -1406,7 +1528,8 @@ def build_section(sec, out, stock, mode, reuse_voice, prefix, reuse_render=False
                          f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}", str(tp)])
                     thumbs.append((f"{prefix}{k:02d} {sh['type']} {i}: {meta['query']}", Image.open(tp).convert("RGB")))
         else:
-            g = GRAPHICS[sh["type"]](sh, shot_marks(sh, clock, idxs[k], starts[k]), dur)
+            cls = BrandEnd if (sh["type"] == "end" and BRAND) else GRAPHICS[sh["type"]]
+            g = cls(sh, shot_marks(sh, clock, idxs[k], starts[k]), dur)
             g._rel = (lambda idx, t0: (lambda self_p: clock.t(self_p, idx) - t0))(idxs[k], starts[k])
             g._rel = g._rel  # instance attribute: called as g._rel(phrase)
             if mode == "build" and reuse_render and clip_ok(dst, frames[k]):
@@ -1419,7 +1542,33 @@ def build_section(sec, out, stock, mode, reuse_voice, prefix, reuse_render=False
     audio = None if mode != "build" else section_audio(sec, voice_wav, sum(frames))
     sr = 48000
     cues = [(0, sec.get("music"))] + [(int(clock.t(c["at"]) * sr), c["mood"]) for c in sec.get("music_cues", [])]
-    return clips, audio, thumbs, credits, sum(frames), cues
+    spans = [(round(s_ * FPS), round(s_ * FPS) + f_, sh["type"]) for s_, f_, sh in zip(starts, frames, shots)]
+    sfx = [(int((clock.t(x["at"]) + x.get("offset", 0)) * sr), x["sound"], x.get("db", -6.0)) for x in sec.get("sfx", [])]
+    if sec.get("auto_sfx", True) and BRAND:
+        for (s0, _, ty) in spans:
+            if ty == "chapter":
+                sfx.append((int(s0 / FPS * sr), "STING_chapter_v1", -9.0))
+    return clips, audio, thumbs, credits, sum(frames), cues, spans, sfx
+
+
+def build_intro(sec, out, mode, reuse_render):
+    """Brand intro section: no narration; sting sound; music silent underneath."""
+    out.mkdir(parents=True, exist_ok=True)
+    dur = sec.get("duration", BRAND["longform"]["intro"]["duration"])
+    nf = round(dur * FPS)
+    g = BrandIntro({"type": "brand_intro"}, {}, nf / FPS)
+    dst = out / "brand_intro.mp4"
+    clips, thumbs = [], []
+    if mode == "build":
+        if not (reuse_render and clip_ok(dst, nf)):
+            render_graphic(g, nf, dst)
+        clips.append(dst)
+    else:
+        thumbs.append(("intro", g.frame(1.9)))
+    sr = 48000
+    snd = sec.get("sound", BRAND["longform"]["intro"]["sound"])
+    return (clips, np.zeros(round(nf / FPS * sr)) if mode == "build" else None, thumbs, [], nf,
+            [(0, None)], [(0, nf, "brand_intro")], [(int(0.05 * sr), snd, -4.0)])
 
 
 def contact_sheet(thumbs, path):
@@ -1435,11 +1584,62 @@ def contact_sheet(thumbs, path):
     print(f"sheet: {path}")
 
 
-def finish(out, slug, clips, audio, sr=48000):
+def subscribe_pop_time(spans, total_frames):
+    """First footage shot (>= 6 s) starting after a third of the video: the pop sits over b-roll, not over a chart."""
+    for a, b, ty in spans:
+        if ty in ("broll", "montage") and a >= total_frames / 3 and (b - a) >= 6 * FPS:
+            return round(a / FPS + 0.8, 2)
+    return None
+
+
+def mix_sfx(mixd, events, sr=48000):
+    """events: [(sample, kit sound name, gain dB)]; SFX are added after ducking so they are never ducked."""
+    for j, snd, db in events:
+        x = load_track(snd, sr) * 10 ** (db / 20)
+        if j < len(mixd):
+            n = min(len(x), len(mixd) - j)
+            mixd[j:j + n] += x[:n]
+    if events:
+        print(f"sfx: {len(events)} placed")
+    return mixd
+
+
+def brand_overlay(out, video, spans, pop_t):
+    """Corner watermark (hidden on chapter cards, intro and end screen) + subscribe lower-third. Re-encodes once."""
+    wc = BRAND["longform"]["watermark"]
+    wm = bimg("logo_bubble", h=wc["height"]).copy()
+    wm.putalpha(wm.getchannel("A").point(lambda v: int(v * wc["opacity"])))
+    wm_p = out / "brand_wm.png"; wm.save(wm_p)
+    hide = [(a / FPS, b / FPS) for a, b, ty in spans if ty in wc["hide_on"]]
+    expr = "+".join(f"between(t,{a:.3f},{b:.3f})" for a, b in hide) or "0"
+    inputs = [FFMPEG, "-nostdin", "-y", "-loglevel", "error", "-i", str(video), "-loop", "1", "-i", str(wm_p)]
+    fc = f"[1:v]format=rgba[wm];[0:v][wm]overlay=W-w-44:H-h-36:shortest=1:enable='not({expr})'[v1]"
+    last = "[v1]"
+    if pop_t is not None:
+        frames = sub_pop_frames(BRAND["longform"]["subscribe_pop"]["duration"])
+        pop_p = out / "brand_subpop.mov"
+        p = subprocess.Popen([FFMPEG, "-nostdin", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba",
+                              "-s", f"{frames[0].width}x{frames[0].height}", "-r", str(FPS), "-i", "-",
+                              "-c:v", "qtrle", str(pop_p)], stdin=subprocess.PIPE)
+        for fr in frames:
+            p.stdin.write(fr.tobytes())
+        p.stdin.close(); p.wait()
+        inputs += ["-itsoffset", f"{pop_t:.3f}", "-i", str(pop_p)]
+        fc += ";[2:v]format=rgba[p];[v1][p]overlay=60:H-h-60:eof_action=pass[v2]"
+        last = "[v2]"
+    dst = out / "video_branded.mp4"
+    print(f"brand overlay: watermark hidden on {len(hide)} shots, subscribe pop at {pop_t}s; re-encoding ...", flush=True)
+    run(inputs + ["-filter_complex", fc, "-map", last, *ENC, "-an", str(dst)])
+    return dst
+
+
+def finish(out, slug, clips, audio, spans=None, pop_t=None, sr=48000):
     lst = out / "concat.txt"
     lst.write_text("".join(f"file '{c.as_posix()}'\n" for c in clips), encoding="utf-8")
     video = out / "video_only.mp4"
     run([FFMPEG, "-nostdin", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(video)])
+    if BRAND and spans:
+        video = brand_overlay(out, video, spans, pop_t)
     wav = out / "mix.wav"
     fade = int(0.6 * sr); audio[-fade:] *= np.linspace(1, 0, fade)
     sf.write(wav, audio, sr)
@@ -1460,16 +1660,29 @@ def finish(out, slug, clips, audio, sr=48000):
 def build(cfg_path, mode, reuse_voice, only=None, reuse_render=False):
     cfg = json.loads(Path(cfg_path).read_text(encoding="utf-8"))
     use_voice(cfg.get("voice"))
+    use_brand(cfg.get("brand"))
     sections = cfg.get("sections") or [cfg]
     out = OUT / cfg["slug"]; out.mkdir(parents=True, exist_ok=True)
     stock = Stock(OUT / "cache" / "broll")
     clips, audio, thumbs, credits, music_cues = [], [], [], [], []
+    spans_all, sfx_all = [], []
     t_acc = 0
-    for si, sec in enumerate(sections):
+    narrated = [x for x in sections if x.get("type") != "brand_intro"]   # folder numbers ignore the intro,
+    for si, sec in enumerate(sections):                                   # so adding one never re-voices
         name = sec.get("name", f"s{si}")
+        if sec.get("type") != "brand_intro":
+            si = narrated.index(sec)
         if only and name not in only:
             continue
-        c, a, th, cr, nf, cues = build_section(sec, out / f"{si:02d}_{name}", stock, mode, reuse_voice, f"[{name}]", reuse_render)
+        if sec.get("type") == "brand_intro":
+            if not BRAND:
+                continue
+            c, a, th, cr, nf, cues, spans, sfx = build_intro(sec, out / f"brand_{name}", mode, reuse_render)
+        else:
+            c, a, th, cr, nf, cues, spans, sfx = build_section(sec, out / f"{si:02d}_{name}", stock, mode, reuse_voice,
+                                                                f"[{name}]", reuse_render)
+        spans_all += [(t_acc + x, t_acc + y, ty) for x, y, ty in spans]
+        sfx_all += [(round(t_acc / FPS * 48000) + j, snd, db) for j, snd, db in sfx]
         print(f"[{name}] {nf / FPS:.1f}s, starts at {int(t_acc / FPS // 60)}:{t_acc / FPS % 60:04.1f}")
         t_acc += nf
         clips += c; thumbs += th; credits += cr
@@ -1488,7 +1701,13 @@ def build(cfg_path, mode, reuse_voice, only=None, reuse_render=False):
         bed = music_bed(music_cues, len(voice), xfade=mcfg.get("xfade", 2.5))
         voice = duck_mix(voice, bed, level_db=mcfg.get("level_db", -15.0), duck_db=mcfg.get("duck_db", -8.0))
         print("music: " + ", ".join(f"{int(s_ / 48000 // 60)}:{s_ / 48000 % 60:04.1f} {k_}" for s_, k_ in music_cues if k_))
-    finish(out, cfg["slug"], clips, voice)
+    pop_t = None
+    if BRAND and cfg.get("subscribe_pop", {}) is not False:
+        pop_t = cfg.get("subscribe_pop", {}).get("time") or subscribe_pop_time(spans_all, t_acc)
+        if pop_t is not None:
+            sfx_all.append((int((pop_t + 0.05) * 48000), BRAND["longform"]["subscribe_pop"]["sound"], -8.0))
+    voice = mix_sfx(voice, sfx_all)
+    finish(out, cfg["slug"], clips, voice, spans_all, pop_t)
 
 
 if __name__ == "__main__":
