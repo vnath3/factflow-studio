@@ -11,6 +11,7 @@ longform/
   build.py           the whole pipeline (voice, stock footage, graphics, assembly)
   requirements.txt
   voice.json         narrator voice (ElevenLabs) and settings
+  soundkit.py        builds the shared sound kit in assets/sound/ (kit.json manifest)
   style/             approved look: style.json + 3 reference frames
   scripts/<slug>.md  the written script (from the cloud chat)
   configs/<slug>.json  narration (spoken form) + shot list, per section
@@ -53,6 +54,9 @@ Copy `configs/upi-was-never-free.json` to `configs/<slug>.json` and change only 
 - Style rules (`style/style.json`): headline states the finding; saffron = main data, navy = comparison,
   red only for problems; every chart and card has a source line.
 
+- `music` (per section): a bed from `assets/sound/kit.json` (`curious`, `tension`, `uplift`, `outro` = that bed's default, or a specific track like `BED_tension_2`); `music_cues`: `[{"at": phrase, "mood": ...}]` to switch mood mid-section.
+  Top-level `music_mix`: `level_db` (music below the voice, default −15), `duck_db` (extra dip while speaking, −8), `xfade` (s).
+
 ### Step 3 · Dry preview — free, no API calls
 `python longform/build.py longform/configs/<slug>.json --dry`
 Fake timings; checks every phrase is found and renders one frame per graphic into
@@ -91,3 +95,15 @@ Commit `configs/<slug>.json` and any `LESSONS.md` line. Never commit `.env` or `
 ## Changing an approved video
 - Wording change in one section → delete that section's `voice.mp3` + `alignment.json`, rebuild with `--reuse-voice --reuse-render` (only that section is re-voiced; it costs that section's characters).
 - Visual change only → edit the shot, rebuild with `--reuse-voice` (free). Delete the shot's clip in `out/<slug>/NN_<section>/shots/` or drop `--reuse-render`.
+
+## Sound kit (made once, reused by every video)
+`assets/sound/kit.json` lists every sound with file, source URL, licence, duration, BPM (rough estimate) and, for beds, `content_id`
+(true = YouTube may auto-claim the video; the Pixabay licence still allows use). `default_beds` picks the track a mood name uses.
+- `sfx/`: 8 sounds × 2 versions (STING_chapter, SFX_whoosh/pop/tick/boom/ding/paper/type), ElevenLabs Sound Effects, peak −1 dBFS.
+  Re-make: `python longform/soundkit.py sfx SFX_pop` (delete its raw file in `out/cache/sound_raw` first; costs credits).
+- `beds/`: 3 Pixabay Music candidates per bed (`BED_curious_1..3`, …), −18 LUFS, trimmed, crossfaded to loop, mp3 192k.
+  Add one: download it, then `python longform/soundkit.py add BED_tension_4 <file> --source <page URL> --licence "Pixabay Content License"`.
+- `ambience/`: AMB_market from Freesound, CC0 only: `python longform/soundkit.py ambience` (needs `FREESOUND_API_KEY` in `.env`).
+- `python longform/soundkit.py list` shows everything and the total size.
+The build loops each bed, crossfades between moods and lowers the music whenever the narrator speaks.
+Changing music on a finished video: edit `music`/`music_cues`, then `--reuse-voice --reuse-render` (a few minutes, no credits).
