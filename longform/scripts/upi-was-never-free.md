@@ -1,7 +1,7 @@
 # UPI Was Never Free — script v1 (2026-12-07)
 
 Source of truth for editing: Claude Doc "Script — UPI Was Never Free" (https://claude.ai/artifact/2oZwHobMYy7M7wsXzXgeZD).
-Voice: channels/longform/voice.json · Style: channels/longform/style/style.json
+Voice: longform/voice.json · Style: longform/style/style.json
 Cues: [CHART] data graphic · [CARD] quote with source · [B-ROLL] stock/AI footage · [TEXT] big words · [TIMELINE]
 Narration rules for TTS: write numbers as words in the voice file; "..." = one-beat pause; questions end with "?".
 Pronunciation: NPCI = N-P-C-I · MDR = M-D-R · crore = krore · PhonePe = phone-pay · RuPay = roo-pay

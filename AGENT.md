@@ -1,5 +1,7 @@
 # AGENT.md — read this first, then nothing else unless told
 
+> **Long-form (16:9) videos are a separate pipeline: read `longform/README.md` instead of this file.** Everything below is for Shorts.
+
 One chat = one video. Target cost: under 1M tokens. Do not re-read engine code; it works. Do not rewrite blocks; write a config.
 
 ## Chronicle = images needed (2 stages, same chat)
