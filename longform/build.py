@@ -25,7 +25,18 @@ LF = Path(__file__).resolve().parent          # longform/
 ROOT = LF.parent                               # repo root: .env and assets/fonts
 OUT = LF / "out"                               # git-ignored
 STYLE = json.loads((LF / "style" / "style.json").read_text(encoding="utf-8"))
-VOICE = json.loads((LF / "voice.json").read_text(encoding="utf-8"))
+VOICES = json.loads((LF / "voice.json").read_text(encoding="utf-8"))   # roster: default + voices
+VOICE = VOICES["voices"][VOICES["default"]]
+
+
+def use_voice(key=None):
+    """Select the narrator for this build: a key from voice.json (config "voice"), else the default."""
+    global VOICE
+    key = key or VOICES["default"]
+    if key not in VOICES["voices"]:
+        sys.exit(f"voice {key!r} not in longform/voice.json ({', '.join(VOICES['voices'])})")
+    VOICE = VOICES["voices"][key]
+    print(f"voice: {key} ({VOICE['name']}, {VOICE['voice_id']})")
 load_dotenv(ROOT / ".env")
 
 W, H = STYLE["frame"]
@@ -104,8 +115,11 @@ def check_keys():
 
 # ---------------------------------------------------------------- voice
 def make_voice(cfg, out, reuse):
-    mp3, align_p = out / "voice.mp3", out / "alignment.json"
-    if not (reuse and mp3.exists() and align_p.exists()):
+    mp3, align_p, vid_p = out / "voice.mp3", out / "alignment.json", out / "voice_id.txt"
+    same_voice = not vid_p.exists() or vid_p.read_text().strip() == VOICE["voice_id"]
+    if reuse and not same_voice:
+        print(f"  voice changed -> re-voicing {out.name}")
+    if not (reuse and same_voice and mp3.exists() and align_p.exists()):
         s = VOICE["settings_start"]
         r = requests.post(
             f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE['voice_id']}/with-timestamps",
@@ -120,6 +134,7 @@ def make_voice(cfg, out, reuse):
         j = r.json()
         mp3.write_bytes(base64.b64decode(j["audio_base64"]))
         align_p.write_text(json.dumps(j["alignment"]), encoding="utf-8")
+        vid_p.write_text(VOICE["voice_id"])
         print(f"voice: {len(cfg['narration'])} chars synthesised")
     wav = out / "voice.wav"
     run([FFMPEG, "-nostdin", "-y", "-i", str(mp3), "-ac", "1", "-ar", "48000", str(wav)])
@@ -1444,6 +1459,7 @@ def finish(out, slug, clips, audio, sr=48000):
 
 def build(cfg_path, mode, reuse_voice, only=None, reuse_render=False):
     cfg = json.loads(Path(cfg_path).read_text(encoding="utf-8"))
+    use_voice(cfg.get("voice"))
     sections = cfg.get("sections") or [cfg]
     out = OUT / cfg["slug"]; out.mkdir(parents=True, exist_ok=True)
     stock = Stock(OUT / "cache" / "broll")

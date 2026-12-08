@@ -1,16 +1,56 @@
 {
- "provider": "elevenlabs",
- "voice_id": "WX1FfGgFI6zq0VFtqCPu",
- "name": "Tutor IN - Long-form Narrator",
- "created": "2026-12-07",
- "design_description": "Indian man, late 20s, clear natural urban Indian English accent. Mid-pitched, warm, slightly bright; close-mic studio sound. Explains like a sharp college tutor telling a story to a smart friend: confident, curious, sincere, never salesy. Measured pace (~145 wpm), crisp consonants. Stresses numbers, pauses before key points, lifts tone on questions. Conversational, natural, not announcer-like.",
- "target_wpm": 145,
+ "default": "gaurav",
+ "note": "Voice IDs are not secrets. The API key lives only in the local .env. A video picks a voice with \"voice\": \"<key>\" in its config; otherwise the default is used.",
  "delivery_rules": [
   "Numbers written as spoken words in the narration file (e.g. 'twenty-four billion')",
   "'...' before a reveal for a one-beat pause",
   "Questions to the viewer end with '?' so the tone lifts",
   "Short and long sentences mixed: about 1 in 4 sentences 8 words or fewer"
  ],
- "settings_start": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.3, "speed": 1.0},
- "note": "Voice ID is not a secret. The API key lives only in the local .env on the production laptop."
+ "voices": {
+  "gaurav": {
+   "voice_id": "SXuKWBhKoIoAHKlf6Gt3",
+   "name": "Gaurav",
+   "source": "ElevenLabs Voice Library",
+   "url": "https://elevenlabs.io/voices/SXuKWBhKoIoAHKlf6Gt3",
+   "description": "Professional and calm Indian English (library category: Informative Educational)",
+   "use": "Default narrator for explainer videos (long-form and Shorts)",
+   "added": "2026-12-08",
+   "settings_start": {
+    "stability": 0.45,
+    "similarity_boost": 0.75,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "rudra": {
+   "voice_id": "tTZ0TVc9Q1bbWngiduLK",
+   "name": "Rudra",
+   "source": "ElevenLabs Voice Library",
+   "url": "https://elevenlabs.io/voices/tTZ0TVc9Q1bbWngiduLK",
+   "description": "Dark, suspenseful, mysterious storyteller; deep, measured tone (library category: Narration)",
+   "use": "Pure storytelling: cold opens, suspense beats, whispered lines. Whisper/emotion tags like [whispers] need a model that supports audio tags (eleven_v3); set tts_model on that section.",
+   "added": "2026-12-08",
+   "settings_start": {
+    "stability": 0.4,
+    "similarity_boost": 0.75,
+    "style": 0.4,
+    "speed": 0.95
+   }
+  },
+  "tutor_in": {
+   "voice_id": "WX1FfGgFI6zq0VFtqCPu",
+   "name": "Tutor IN - Long-form Narrator",
+   "source": "ElevenLabs Voice Design",
+   "created": "2026-12-07",
+   "description": "Indian man, late 20s, clear natural urban Indian English accent. Mid-pitched, warm, slightly bright; close-mic studio sound. Explains like a sharp college tutor telling a story to a smart friend: confident, curious, sincere, never salesy. Measured pace (~145 wpm), crisp consonants. Stresses numbers, pauses before key points, lifts tone on questions. Conversational, natural, not announcer-like.",
+   "use": "Used for 'UPI Was Never Free' (2026-12). Accent drifts at times; replaced by gaurav for new videos.",
+   "settings_start": {
+    "stability": 0.45,
+    "similarity_boost": 0.75,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  }
+ }
 }
