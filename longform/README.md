@@ -1,0 +1,93 @@
+# Long-form pipeline (16:9, 10–20 min explainers)
+
+Separate from the Shorts engine (`engine/`, `make_video.py`, `AGENT.md`). Shares only `assets/fonts`.
+One video = one script + one config. No code changes per video.
+
+```
+longform/
+  README.md          this file: the workflow, step by step
+  SETUP_LAPTOP.md    Step 0 details (one time per machine)
+  LESSONS.md         one line per problem found; read before Step 2
+  build.py           the whole pipeline (voice, stock footage, graphics, assembly)
+  requirements.txt
+  voice.json         narrator voice (ElevenLabs) and settings
+  style/             approved look: style.json + 3 reference frames
+  scripts/<slug>.md  the written script (from the cloud chat)
+  configs/<slug>.json  narration (spoken form) + shot list, per section
+  out/<slug>/        build output, git-ignored (voice files, clips, final MP4)
+```
+
+## Where things run
+| Who | Does |
+|---|---|
+| Cloud chat (Claude.ai) | Research, script, packaging → commits `scripts/<slug>.md` |
+| Laptop (Claude Code) | Steps 0–7 below: voice, footage, graphics, video |
+
+## The steps
+
+Each step says what it costs. **ElevenLabs credits** ≈ 1 per spoken character (model `eleven_multilingual_v2`).
+Pexels is free. Everything else runs locally for free.
+
+### Step 0 · Setup (once per laptop) — free
+See `SETUP_LAPTOP.md`. Ends with:
+`python longform/build.py --check-keys`
+
+### Step 1 · Script — free (cloud chat)
+`scripts/<slug>.md` with sections (`## Hook`, `## Chapter 1 …`) and visual cues in brackets:
+`[CHART …]` `[CARD …]` `[B-ROLL …]` `[TEXT …]` `[TIMELINE …]`, each chart/card with its source.
+
+### Step 2 · Config — free
+Copy `configs/upi-was-never-free.json` to `configs/<slug>.json` and change only content:
+- `sections`: one per script section (`hook`, `ch1` … `ch5`), each with
+  - `narration`: the spoken text. Numbers as words, `U-P-I` style for initialisms, respellings
+    from the script's pronunciation line (`krore`, `Phone-pay`), `...` before a reveal.
+  - `shots`: each starts `at` a phrase of the narration (exact text, first time it appears after the previous shot).
+    In-shot animations use `mark` phrases the same way.
+  - `lead_in` (silence before the voice, 1.4 for chapters so the chapter card can be read), `tail` (10 on the last section for the end screen).
+- Shot types (see each class in `build.py` for its fields):
+  - charts: `bars`, `line`, `donut`, `share_cols`, `meter`, `counter`, `stats`, `table`
+  - diagrams: `flow`, `loop`, `funnel`, `tree`, `timeline`, `network`
+  - cards: `fact_card` (`quote: true` only for the source's exact words), `text`, `chapter`,
+    `questions`, `deadline`, `scenarios`, `calc`, `big_number`, `end`
+  - footage: `broll` (with optional `overlay` caption), `montage` (several clips)
+- Style rules (`style/style.json`): headline states the finding; saffron = main data, navy = comparison,
+  red only for problems; every chart and card has a source line.
+
+### Step 3 · Dry preview — free, no API calls
+`python longform/build.py longform/configs/<slug>.json --dry`
+Fake timings; checks every phrase is found and renders one frame per graphic into
+`out/<slug>/sheet_dry.jpg`. Fix layout here, before spending credits.
+
+### Step 4 · Pilot (the Hook) — about 1,500 credits — **approval gate**
+`python longform/build.py longform/configs/<slug>.json --only hook --stills`  → voice + footage, `out/<slug>/sheet.jpg`
+`python longform/build.py longform/configs/<slug>.json --only hook --reuse-voice`  → `out/<slug>/<slug>.mp4` (the Hook only)
+Show it. **Wait for approval** before Step 5.
+
+### Step 5 · Voice the rest + check footage — rest of the credits (~10,000 for 12 min)
+Check the balance first: total narration characters minus the Hook.
+`python longform/build.py longform/configs/<slug>.json --stills --reuse-voice`
+Voices each section once (cached in `out/<slug>/NN_<section>/voice.mp3`), downloads stock clips,
+writes `sheet.jpg`. Replace bad clips by changing that shot's `queries`; re-run with `--reuse-voice` (free).
+
+### Step 6 · Full build — free (local), 15–30 min
+`python longform/build.py longform/configs/<slug>.json --reuse-voice --reuse-render`
+Renders every shot (keeps valid clips from earlier runs), joins them, sets loudness to −14 LUFS.
+Check the log: video and audio durations must match (they are printed at the end).
+
+### Step 7 · Deliver
+Send `out/<slug>/<slug>.mp4`; list the figures that need checking before publishing.
+Commit `configs/<slug>.json` and any `LESSONS.md` line. Never commit `.env` or `out/`.
+
+## Flags
+| Flag | Effect |
+|---|---|
+| `--dry` | fake timings, no API calls, graphics sheet only |
+| `--stills` | real voice + footage, contact sheet, no video |
+| `--only hook ch1` | build only these sections |
+| `--reuse-voice` | never re-call ElevenLabs if the section's voice exists |
+| `--reuse-render` | keep shot clips that exist and have the right frame count |
+| `--check-keys` | test the API keys |
+
+## Changing an approved video
+- Wording change in one section → delete that section's `voice.mp3` + `alignment.json`, rebuild with `--reuse-voice --reuse-render` (only that section is re-voiced; it costs that section's characters).
+- Visual change only → edit the shot, rebuild with `--reuse-voice` (free). Delete the shot's clip in `out/<slug>/NN_<section>/shots/` or drop `--reuse-render`.

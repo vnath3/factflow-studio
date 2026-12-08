@@ -1,0 +1,1419 @@
+{
+ "slug": "upi-was-never-free",
+ "title": "UPI Was Never Free",
+ "script": "longform/scripts/upi-was-never-free.md",
+ "sections": [
+  {
+   "name": "hook",
+   "narration": "Every time you scan a QR code... it costs someone about one rupee thirty-eight paise. Not you. Not the chaiwala. Someone else. Last month, Indians made twenty-four point seven two billion U-P-I payments, worth thirty-one lakh krore rupees. That's more than eight hundred million payments, every single day. And almost none of them carried a fee. So who pays? For six years, the answer was quiet: the government, and the banks. This year, the government set aside two thousand krore rupees for it. The payments industry says the real bill is about... twenty thousand seven hundred krore. But the problem is bigger than money. In a few weeks, on thirty-first December, a rule written in twenty twenty is due to kick in. It says no single U-P-I app can handle more than thirty percent of all payments. Today, two apps, Phone-pay and Google Pay, handle seventy-seven percent. The only way to obey that rule? Stop adding new users. And weeks after the deadline, Phone-pay wants to list on the stock market at up to fifteen billion dollars... even though it lost two thousand seven hundred and ninety-two krore rupees last year. So in this video, four questions. Who is really paying for your free U-P-I? How did two apps end up with three-quarters of the market? How is a loss-making company worth fifteen billion dollars? And what happens to you when U-P-I gets a price? Let's start with the money.",
+   "lead_in": 0.9,
+   "tail": 0.5,
+   "chime_at": 0.25,
+   "shots": [
+    {
+     "type": "broll",
+     "at": "Every time",
+     "queries": [
+      "paying with phone qr code shop",
+      "qr code payment store",
+      "scanning qr code payment phone"
+     ]
+    },
+    {
+     "type": "big_number",
+     "at": "Not you.",
+     "number": "₹1.38",
+     "label": "per payment",
+     "lines": [
+      [
+       "Not you.",
+       "Not you."
+      ],
+      [
+       "Not the chaiwala.",
+       "Not the chaiwala."
+      ],
+      [
+       "Someone else.",
+       "Someone else."
+      ]
+     ],
+     "source": "Industry estimate (₹1.38 per merchant payment) via Outlook Business"
+    },
+    {
+     "type": "montage",
+     "at": "Last month",
+     "queries": [
+      [
+       "indian grocery store",
+       "small shop counter india"
+      ],
+      [
+       "india petrol pump",
+       "fuel station attendant",
+       "gas station refuel car"
+      ],
+      [
+       "auto rickshaw india",
+       "tuk tuk street"
+      ],
+      [
+       "vegetable market vendor",
+       "street vegetable seller"
+      ]
+     ]
+    },
+    {
+     "type": "counter",
+     "at": "That's more than",
+     "headline": "Last month India made 24.72 billion UPI payments",
+     "subtitle": "UPI payments in November 2026 (count)",
+     "value": 24.72,
+     "unit": "billion",
+     "stats": [
+      [
+       "eight hundred million",
+       "800 million+",
+       "payments a day"
+      ],
+      [
+       "almost none",
+       "₹0",
+       "fee on almost all of them"
+      ]
+     ],
+     "source": "Source: NPCI via Inc42"
+    },
+    {
+     "type": "broll",
+     "at": "So who pays?",
+     "queries": [
+      "counting indian rupee notes",
+      "indian rupee money",
+      "bank cashier counting money"
+     ]
+    },
+    {
+     "type": "bars",
+     "at": "This year",
+     "headline": "The government covers about a tenth of UPI's bill",
+     "subtitle": "Yearly cost of running UPI vs the government's incentive, FY 2026-27 (₹ crore)",
+     "bars": [
+      {
+       "value": 2000,
+       "text": "₹2,000",
+       "label": "Government incentive",
+       "sub": "Budget 2026-27",
+       "color": "navy",
+       "mark": "two thousand krore"
+      },
+      {
+       "value": 20700,
+       "text": "₹20,700",
+       "label": "Cost of running UPI",
+       "sub": "Industry estimate",
+       "color": "saffron",
+       "mark": "twenty thousand seven hundred"
+      }
+     ],
+     "gap": {
+      "text": "₹18,700 cr",
+      "sub": "gap: who pays?",
+      "mark": "But the problem"
+     },
+     "source": "Sources: Union Budget 2026-27 via Business Standard · industry estimate (₹1.38 per payment) via Outlook Business"
+    },
+    {
+     "type": "deadline",
+     "at": "In a few weeks",
+     "kicker": "THE DEADLINE",
+     "big": "31 December 2026",
+     "rule_mark": "It says",
+     "rule": "NPCI rule from 2020: no single UPI app may handle more than 30% of all payments",
+     "source": "Source: NPCI circular, November 2020"
+    },
+    {
+     "type": "donut",
+     "at": "Today, two apps",
+     "headline": "Two apps handle 77% of UPI payments",
+     "subtitle": "Share of UPI payments by app, October 2026 (% of volume)",
+     "share": 77,
+     "share_mark": "seventy-seven",
+     "share_label": "PhonePe + Google Pay",
+     "rest_label": "Everyone else",
+     "cap": 30,
+     "note_mark": "The only way",
+     "note": [
+      "To get under 30%:",
+      "stop adding new users"
+     ],
+     "source": "Source: NPCI app-wise UPI statistics, October 2026"
+    },
+    {
+     "type": "fact_card",
+     "at": "And weeks after",
+     "context": "What Reuters reported about PhonePe's stock-market listing",
+     "lines": [
+      "PhonePe targets a $12–15 bn valuation,",
+      "listing between January and March 2027"
+     ],
+     "highlight": "$12–15 bn valuation",
+     "highlight_mark": "fifteen billion",
+     "attrib": "— Reuters",
+     "reported": "Reported by Scommerce",
+     "stat_mark": "even though",
+     "stat": "Net loss, FY 2025-26: ₹2,792 crore",
+     "stat_source": "RoC filings via Inc42"
+    },
+    {
+     "type": "questions",
+     "at": "So in this video",
+     "kicker": "FOUR QUESTIONS",
+     "items": [
+      [
+       "Who is really",
+       "Who is really paying for free UPI?"
+      ],
+      [
+       "How did two apps",
+       "How did two apps take three-quarters?"
+      ],
+      [
+       "How is a loss-making",
+       "How is a loss-maker worth $15 billion?"
+      ],
+      [
+       "And what happens",
+       "What happens when UPI gets a price?"
+      ]
+     ],
+     "progress": [
+      "Who pays",
+      "The duopoly",
+      "The rule",
+      "$15 billion",
+      "What changes"
+     ],
+     "go_mark": "Let's start"
+    }
+   ]
+  },
+  {
+   "name": "ch1",
+   "narration": "When you pay fifty rupees for chai, that money makes a journey. It leaves your app, goes to your bank, passes through N-P-C-I, which runs the U-P-I network, and lands in the chaiwala's bank... all in about two seconds. Every one of those steps runs on servers, bandwidth, fraud checks and support staff. None of that is free. With cards, the shop pays for it. Every time you swipe a card, the merchant gives up a small cut, typically one to two percent. That cut is called the M-D-R, the merchant discount rate. U-P-I used to have one too, up to zero point three percent. Then, in January twenty twenty, the government made it zero. The goal was simple: get every shop in India to accept digital payments. And it worked... spectacularly. But zero fees didn't make the cost disappear. It just moved it. The government started paying banks an incentive to keep U-P-I running. One thousand three hundred and eighty-nine krore rupees in twenty twenty-one, twenty-two. Three thousand six hundred and thirty-one krore at its peak, in twenty twenty-three, twenty-four. And for this year, two thousand krore. Now compare that with what the industry says it costs. About one rupee thirty-eight paise for every merchant payment. Multiply that across roughly fifteen thousand krore merchant payments a year, and you get about... twenty thousand seven hundred krore rupees. So the government covers roughly a tenth of the bill. Banks and payment apps absorb the rest, and many apps fund it with investors' money. N-P-C-I itself calls the government money short-term bridge funding, not a permanent fix. And the R-B-I Governor has put it even more simply: someone has to pay. Either everyone, through taxes, or the people who use it, through fees. Which means if you pay taxes, you are already paying for free U-P-I. You just never see the bill. So why not simply charge a small fee? Because of what free U-P-I built... two giants.",
+   "lead_in": 1.4,
+   "tail": 0.6,
+   "shots": [
+    {
+     "type": "chapter",
+     "at": "When you pay",
+     "n": 1,
+     "title": "Who pays?",
+     "subtitle": "The real cost behind ₹0 UPI payments",
+     "progress": [
+      "Who pays",
+      "The duopoly",
+      "The rule",
+      "$15 billion",
+      "What changes"
+     ]
+    },
+    {
+     "type": "flow",
+     "at": "It leaves your app",
+     "headline": "A ₹50 UPI payment makes five hops in two seconds",
+     "subtitle": "Path of one UPI payment from your phone to the shop",
+     "source": "Source: NPCI",
+     "steps": [
+      {
+       "t": "Your phone"
+      },
+      {
+       "t": "PhonePe or GPay",
+       "mark": "your app"
+      },
+      {
+       "t": "Your bank",
+       "mark": "goes to your bank"
+      },
+      {
+       "t": "NPCI",
+       "mark": "passes through"
+      },
+      {
+       "t": "Chaiwala's bank",
+       "mark": "and lands in"
+      },
+      {
+       "t": "His sound box",
+       "mark": "all in about two seconds"
+      }
+     ]
+    },
+    {
+     "type": "broll",
+     "at": "Every one of those steps",
+     "queries": [
+      "server room data center",
+      "data center lights",
+      "bank office workers computers"
+     ]
+    },
+    {
+     "type": "text",
+     "at": "With cards",
+     "lines": [
+      {
+       "t": "Cards: the shop pays 1–2%",
+       "size": "l"
+      },
+      {
+       "t": "MDR = the fee a shop pays to accept a payment",
+       "size": "m",
+       "hl": true,
+       "mark": "That cut is called"
+      }
+     ],
+     "bg": "paper"
+    },
+    {
+     "type": "line",
+     "at": "U-P-I used to have one too",
+     "headline": "After fees went to zero, UPI took off",
+     "subtitle": "UPI payments per month (billion), January of each year and November 2026",
+     "source": "Source: NPCI monthly UPI statistics",
+     "points": [
+      [
+       "Jan 2020",
+       1.3
+      ],
+      [
+       "Jan 2021",
+       2.3
+      ],
+      [
+       "Jan 2022",
+       4.62
+      ],
+      [
+       "Jan 2023",
+       8.04
+      ],
+      [
+       "Jan 2024",
+       12.2
+      ],
+      [
+       "Jan 2025",
+       16.99
+      ],
+      [
+       "Nov 2026",
+       24.72
+      ]
+     ],
+     "ymax": 26,
+     "ticks": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+     ],
+     "last_label": "24.72 bn",
+     "annotations": [
+      {
+       "index": 0,
+       "text": "MDR set to zero",
+       "mark": "made it zero"
+      }
+     ],
+     "draw_mark": "made it zero",
+     "draw_secs": 3.5
+    },
+    {
+     "type": "text",
+     "at": "But zero fees",
+     "lines": [
+      {
+       "t": "Zero fees didn't remove the cost.",
+       "size": "m",
+       "color": "grey"
+      },
+      {
+       "t": "It just moved it.",
+       "size": "l",
+       "hl": true,
+       "mark": "It just moved it"
+      }
+     ],
+     "bg": "paper"
+    },
+    {
+     "type": "bars",
+     "at": "The government started",
+     "headline": "The government's UPI incentive peaked in 2023-24",
+     "subtitle": "Government incentive to banks for UPI, by financial year (₹ crore)",
+     "source": "Source: Union Budget documents and government statements",
+     "bars": [
+      {
+       "value": 1389,
+       "text": "₹1,389",
+       "label": "FY22",
+       "mark": "One thousand three hundred"
+      },
+      {
+       "value": 2210,
+       "text": "₹2,210",
+       "label": "FY23",
+       "mark": "Three thousand six hundred",
+       "offset": -0.7
+      },
+      {
+       "value": 3631,
+       "text": "₹3,631",
+       "label": "FY24",
+       "sub": "peak",
+       "mark": "Three thousand six hundred"
+      },
+      {
+       "value": 1500,
+       "text": "₹1,500",
+       "label": "FY25",
+       "sub": "approved",
+       "mark": "And for this year",
+       "offset": -0.9
+      },
+      {
+       "value": 2196,
+       "text": "₹2,196",
+       "label": "FY26",
+       "sub": "final",
+       "mark": "And for this year",
+       "offset": -0.5
+      },
+      {
+       "value": 2000,
+       "text": "₹2,000",
+       "label": "FY27",
+       "sub": "budget",
+       "color": "navy",
+       "mark": "two thousand krore"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "at": "Now compare",
+     "headline": "The government covers about a tenth of UPI's bill",
+     "subtitle": "Yearly cost of running UPI vs the government's incentive, FY 2026-27 (₹ crore)",
+     "bars": [
+      {
+       "value": 2000,
+       "text": "₹2,000",
+       "label": "Government incentive",
+       "sub": "Budget 2026-27",
+       "color": "navy",
+       "mark": "Now compare",
+       "offset": 0.4
+      },
+      {
+       "value": 20700,
+       "text": "₹20,700",
+       "label": "Cost of running UPI",
+       "sub": "Industry estimate",
+       "color": "saffron",
+       "mark": "twenty thousand seven hundred"
+      }
+     ],
+     "gap": {
+      "text": "₹18,700 cr",
+      "sub": "who covers this?"
+     },
+     "source": "Sources: Union Budget 2026-27 via Business Standard · industry estimate (₹1.38 per payment) via Outlook Business"
+    },
+    {
+     "type": "fact_card",
+     "at": "N-P-C-I itself calls",
+     "context": "What NPCI says about the government's UPI incentive",
+     "lines": [
+      "Short-term bridge funding",
+      "rather than a permanent measure."
+     ],
+     "attrib": "— NPCI, FAQ on the new UPI fee framework",
+     "reported": "Reported by DT Next",
+     "highlight": "Short-term bridge funding",
+     "highlight_mark": "short-term",
+     "quote": true
+    },
+    {
+     "type": "fact_card",
+     "at": "And the R-B-I Governor",
+     "context": "What the RBI Governor has said about UPI's cost",
+     "lines": [
+      "The cost has to be borne either",
+      "through taxes or by the users"
+     ],
+     "attrib": "— Sanjay Malhotra, RBI Governor (paraphrased)",
+     "reported": "Reported by Outlook Business",
+     "highlight": "through taxes or by the users",
+     "highlight_mark": "through taxes"
+    },
+    {
+     "type": "text",
+     "at": "Which means if you pay taxes",
+     "lines": [
+      {
+       "t": "Pay taxes?",
+       "size": "m",
+       "color": "grey"
+      },
+      {
+       "t": "You already pay for free UPI.",
+       "size": "l",
+       "hl": true,
+       "mark": "you are already paying"
+      },
+      {
+       "t": "You just never see the bill.",
+       "size": "m",
+       "color": "grey",
+       "mark": "You just never"
+      }
+     ],
+     "bg": "paper"
+    },
+    {
+     "type": "text",
+     "at": "So why not simply",
+     "lines": [
+      {
+       "t": "Why not charge a small fee?",
+       "size": "m",
+       "color": "navy_text"
+      },
+      {
+       "t": "Free UPI built two giants.",
+       "size": "l",
+       "mark": "Because of what"
+      }
+     ],
+     "bg": "navy"
+    }
+   ]
+  },
+  {
+   "name": "ch2",
+   "narration": "U-P-I was built as public infrastructure. Any bank, any app, could plug in. In theory, a thousand apps could compete. In practice... two won. Phone-pay arrived in twenty sixteen, the year U-P-I began. Google came a year later. Both did the same three things, and did them faster than anyone else. One: they paid you to switch. Cashback, scratch cards, rewards, funded by billions of investor dollars. Two: they put a Q-R code in every shop. Then a speaker that shouts, payment received. Phone-pay alone has more than ninety-two lakh payment devices deployed across its merchants. Three: once your family, your landlord and your chaiwala were on the same app, you stayed. Every new user made the app more useful for the next one. That's a network effect, and it's very hard to break. Then, in twenty twenty-four, the R-B-I restricted Paytm Payments Bank, and many Paytm users moved, mostly to the two leaders. By late twenty twenty-three, a parliamentary panel noted that Phone-pay held forty-seven percent of U-P-I, and Google Pay thirty-six. By October twenty twenty-four, the two together crossed eighty-five percent. Why does that worry anyone? Because U-P-I now carries most of India's everyday payments. If one app goes down, half the country can't pay for groceries. Regulators call this concentration risk. And there's a second worry. The two leaders are owned by Walmart and Google. Phone-pay even moved its legal home back to India, paying about one billion dollars in tax to do so. Still, a parliamentary panel urged the government to back Indian alternatives. So back in November twenty twenty, N-P-C-I wrote a rule: no app may handle more than thirty percent of U-P-I volume. That rule was supposed to start in twenty twenty-one. Then twenty twenty-two. Then twenty twenty-four. Now, thirty-first December twenty twenty-six. Which raises the obvious question: why does India keep delaying its own rule?",
+   "lead_in": 1.4,
+   "tail": 0.6,
+   "shots": [
+    {
+     "type": "chapter",
+     "at": "U-P-I was built",
+     "n": 2,
+     "title": "The duopoly",
+     "subtitle": "How two apps took three-quarters of UPI",
+     "progress": [
+      "Who pays",
+      "The duopoly",
+      "The rule",
+      "$15 billion",
+      "What changes"
+     ]
+    },
+    {
+     "type": "timeline",
+     "at": "In practice",
+     "headline": "Two apps got in early and moved fastest",
+     "subtitle": "Key moments in UPI's history",
+     "source": "Sources: NPCI, RBI",
+     "items": [
+      {
+       "y": "2016",
+       "t": "UPI launches",
+       "mark": "In practice"
+      },
+      {
+       "y": "2016",
+       "t": "PhonePe joins",
+       "mark": "Phone-pay arrived",
+       "key": true
+      },
+      {
+       "y": "Nov 2016",
+       "t": "Demonetisation"
+      },
+      {
+       "y": "2017",
+       "t": "Google enters with Tez, later Google Pay",
+       "mark": "Google came",
+       "key": true
+      },
+      {
+       "y": "2020",
+       "t": "Zero MDR",
+       "mark": "Both did"
+      },
+      {
+       "y": "2024",
+       "t": "Paytm Payments Bank restricted"
+      }
+     ]
+    },
+    {
+     "type": "broll",
+     "at": "One: they paid you",
+     "queries": [
+      "phone app cashback reward",
+      "smartphone app shopping",
+      "person using smartphone app"
+     ],
+     "overlay": "1 · They paid you to switch"
+    },
+    {
+     "type": "broll",
+     "at": "Two: they put",
+     "queries": [
+      "shop qr code payment",
+      "qr code scan shop counter",
+      "paying with phone qr code shop"
+     ],
+     "overlay": "2 · A QR code in every shop"
+    },
+    {
+     "type": "stats",
+     "at": "Phone-pay alone",
+     "headline": "PhonePe has a payment device at over 92 lakh shops",
+     "subtitle": "PhonePe payment devices deployed at merchants, September 2025",
+     "source": "Source: Inc42",
+     "items": [
+      {
+       "v": "92 lakh+",
+       "label": "payment devices at merchants",
+       "mark": "ninety-two lakh"
+      }
+     ]
+    },
+    {
+     "type": "network",
+     "at": "Three: once your family",
+     "headline": "3 · Every new user makes the app more useful",
+     "subtitle": "A network effect: people join the app their contacts already use",
+     "hubs": [
+      "PhonePe",
+      "Google Pay"
+     ]
+    },
+    {
+     "type": "broll",
+     "at": "Then, in twenty twenty-four",
+     "queries": [
+      "people using smartphones india",
+      "indian man using smartphone",
+      "mobile phone street india"
+     ]
+    },
+    {
+     "type": "share_cols",
+     "at": "By late twenty twenty-three",
+     "headline": "Two apps have held over three-quarters of UPI",
+     "subtitle": "Share of UPI payments, PhonePe + Google Pay (% of volume)",
+     "source": "Sources: parliamentary panel (2023); NPCI app-wise UPI statistics (2024, 2026)",
+     "cols": [
+      {
+       "label": "Late 2023",
+       "segs": [
+        [
+         47,
+         "saffron",
+         "PhonePe 47%"
+        ],
+        [
+         36,
+         "navy",
+         "GPay 36%"
+        ]
+       ],
+       "top": "83%",
+       "mark": "forty-seven"
+      },
+      {
+       "label": "Oct 2024",
+       "segs": [
+        [
+         85,
+         "saffron",
+         "Both apps"
+        ]
+       ],
+       "top": "85%+",
+       "mark": "eighty-five"
+      },
+      {
+       "label": "Oct 2026",
+       "segs": [
+        [
+         77,
+         "saffron",
+         "Both apps"
+        ]
+       ],
+       "top": "77%",
+       "mark": "Why does that worry"
+      }
+     ],
+     "cap": 30,
+     "cap_mark": "Why does that worry"
+    },
+    {
+     "type": "text",
+     "at": "If one app goes down",
+     "lines": [
+      {
+       "t": "One outage, and half the country can't pay",
+       "size": "m",
+       "color": "navy_text"
+      },
+      {
+       "t": "CONCENTRATION RISK",
+       "size": "l",
+       "color": "saffron",
+       "mark": "Regulators call"
+      }
+     ],
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "at": "And there's a second worry",
+     "lines": [
+      {
+       "t": "Who owns the two leaders?",
+       "size": "m",
+       "color": "grey"
+      },
+      {
+       "t": "PhonePe → Walmart",
+       "size": "l",
+       "mark": "The two leaders"
+      },
+      {
+       "t": "Google Pay → Google",
+       "size": "l",
+       "mark": "Walmart and Google"
+      }
+     ],
+     "bg": "paper"
+    },
+    {
+     "type": "fact_card",
+     "at": "Phone-pay even moved",
+     "context": "What PhonePe paid to move its legal home to India",
+     "lines": [
+      "PhonePe paid about $1 bn in capital gains",
+      "tax to shift its domicile to India"
+     ],
+     "attrib": "— Business Standard",
+     "highlight": "$1 bn",
+     "highlight_mark": "one billion"
+    },
+    {
+     "type": "text",
+     "at": "So back in November",
+     "lines": [
+      {
+       "t": "NPCI rule, November 2020",
+       "size": "m",
+       "color": "grey"
+      },
+      {
+       "t": "MAX 30% PER APP",
+       "size": "xl",
+       "color": "saffron",
+       "mark": "no app may handle"
+      }
+     ],
+     "bg": "paper"
+    },
+    {
+     "type": "timeline",
+     "at": "That rule was supposed",
+     "headline": "The 30% cap keeps getting pushed back",
+     "subtitle": "Deadlines for NPCI's market-share cap",
+     "source": "Source: NPCI circulars",
+     "items": [
+      {
+       "y": "2021",
+       "t": "first deadline",
+       "mark": "twenty twenty-one"
+      },
+      {
+       "y": "2022",
+       "t": "extended",
+       "mark": "Then twenty twenty-two"
+      },
+      {
+       "y": "2024",
+       "t": "extended",
+       "mark": "Then twenty twenty-four"
+      },
+      {
+       "y": "31 Dec 2026",
+       "t": "current deadline",
+       "mark": "Now, thirty-first",
+       "pulse": true
+      }
+     ],
+     "strike": [
+      0,
+      1,
+      2
+     ],
+     "strike_mark": "Which raises"
+    }
+   ]
+  },
+  {
+   "name": "ch3",
+   "narration": "Imagine you're N-P-C-I on the first of January. Phone-pay is at about forty-five percent. The rule says thirty. What do you actually do? You can't ask people to stop using Phone-pay. You can't move existing payments to another app. The only practical lever is to tell the app: stop signing up new users, until your share falls. Now think about what that means. Krores of first-time users, often in small towns, told: you can't join the app your whole family uses. That's the opposite of what the government spent six years building. So the deadline moves. Twenty twenty-one. Twenty twenty-two. Twenty twenty-four. Now, twenty twenty-six. But here's the deeper problem. The cap only works if other apps can grow. And other apps can't grow, because there's no money in U-P-I payments. That's the trap. To break a duopoly, you need challengers. To fund challengers, you need fees. And nobody wants to be the government that made U-P-I cost money. This year, India finally tried to break that loop. N-P-C-I proposed a fee of zero point four percent on merchant payments above two thousand rupees, capped at three hundred rupees per payment. Person-to-person transfers, small payments and small merchants would stay free. It was due to start on fifteenth October twenty twenty-six. Two days before, it was called off, citing the festive season. Traders' associations had opposed it, saying it would raise their costs. It turned political, too. The Congress party's Jairam Ramesh alleged that the fee was being brought in under pressure from the United States, to help card companies compete with U-P-I. The government and the R-B-I have framed it differently: as a question of who pays to keep the system running. There has been some progress. The two leaders' combined share fell from over eighty-five percent to seventy-seven percent in two years, as smaller apps slowly grew. But seventy-seven percent shared between two is still a long way from thirty percent each. And right now, N-P-C-I is reportedly weighing yet another extension, though Business Standard reports it is unlikely to be as long as the last two. Which is a problem for exactly one company more than any other: the one planning to sell its shares to the public, in a few weeks.",
+   "lead_in": 1.4,
+   "tail": 0.6,
+   "shots": [
+    {
+     "type": "chapter",
+     "at": "Imagine you're",
+     "n": 3,
+     "title": "The rule nobody enforces",
+     "subtitle": "Why NPCI keeps delaying its own cap",
+     "progress": [
+      "Who pays",
+      "The duopoly",
+      "The rule",
+      "$15 billion",
+      "What changes"
+     ]
+    },
+    {
+     "type": "meter",
+     "at": "Phone-pay is at about",
+     "headline": "PhonePe alone is far above the 30% cap",
+     "subtitle": "PhonePe's share of UPI payments, approximate (%)",
+     "source": "Source: NPCI app-wise UPI statistics",
+     "value": 45,
+     "value_mark": "forty-five",
+     "value_label": "PhonePe",
+     "cap": 30,
+     "cap_mark": "The rule says"
+    },
+    {
+     "type": "broll",
+     "at": "The only practical lever",
+     "queries": [
+      "hand scrolling smartphone close up",
+      "woman using smartphone close up",
+      "person typing on phone"
+     ],
+     "overlay": "New sign-ups: not available"
+    },
+    {
+     "type": "broll",
+     "at": "Now think about",
+     "queries": [
+      "indian woman using smartphone",
+      "indian family looking at phone",
+      "elderly man using smartphone"
+     ]
+    },
+    {
+     "type": "timeline",
+     "at": "So the deadline moves",
+     "headline": "So the deadline moves",
+     "subtitle": "Deadlines for NPCI's 30% market-share cap",
+     "source": "Source: NPCI circulars",
+     "items": [
+      {
+       "y": "2021",
+       "mark": "Twenty twenty-one"
+      },
+      {
+       "y": "2022",
+       "mark": "Twenty twenty-two"
+      },
+      {
+       "y": "2024",
+       "mark": "Twenty twenty-four"
+      },
+      {
+       "y": "31 Dec 2026",
+       "mark": "Now, twenty twenty-six",
+       "pulse": true
+      }
+     ],
+     "strike": [
+      0,
+      1,
+      2
+     ],
+     "strike_mark": "Now, twenty twenty-six"
+    },
+    {
+     "type": "loop",
+     "at": "But here's the deeper problem",
+     "headline": "The trap: no fee, no challengers, no cap",
+     "subtitle": "Why the 30% cap keeps getting delayed",
+     "nodes": [
+      {
+       "t": "Cap needs competitors",
+       "mark": "The cap only works",
+       "key": true
+      },
+      {
+       "t": "Competitors need revenue",
+       "mark": "And other apps can't grow"
+      },
+      {
+       "t": "Revenue needs a fee (MDR)",
+       "mark": "no money in"
+      },
+      {
+       "t": "A fee is politically unpopular",
+       "mark": "And nobody wants"
+      },
+      {
+       "t": "Cap delayed",
+       "mark": "That's the trap"
+      }
+     ]
+    },
+    {
+     "type": "tree",
+     "at": "N-P-C-I proposed",
+     "headline": "The proposed fee hit only big merchant payments",
+     "subtitle": "NPCI's proposed UPI fee (MDR), 2026",
+     "source": "Source: NPCI proposal, as reported by Inc42",
+     "rows": [
+      {
+       "q": "Paying a person?",
+       "a": "Free",
+       "mark": "Person-to-person"
+      },
+      {
+       "q": "Under ₹2,000?",
+       "a": "Free",
+       "mark": "small payments"
+      },
+      {
+       "q": "Small merchant?",
+       "a": "Free",
+       "mark": "small merchants"
+      },
+      {
+       "q": "Large merchant, above ₹2,000",
+       "a": "0.4%, max ₹300",
+       "hot": true,
+       "mark": "would stay free"
+      }
+     ]
+    },
+    {
+     "type": "fact_card",
+     "at": "It was due to start",
+     "context": "What happened to the fee",
+     "lines": [
+      "UPI fee rollout deferred two days before",
+      "its 15 October 2026 start"
+     ],
+     "attrib": "— Inc42",
+     "highlight": "deferred two days before",
+     "highlight_mark": "Two days before"
+    },
+    {
+     "type": "fact_card",
+     "at": "It turned political",
+     "context": "The political fight over the fee",
+     "lines": [
+      "Jairam Ramesh (Congress) alleges the fee",
+      "came from a US demand"
+     ],
+     "attrib": "— Al Jazeera, 17 September 2026",
+     "highlight": "came from a US demand",
+     "highlight_mark": "under pressure"
+    },
+    {
+     "type": "fact_card",
+     "at": "The government and the R-B-I",
+     "context": "How the RBI frames it",
+     "lines": [
+      "RBI Governor: costs must be borne",
+      "by taxpayers or by users"
+     ],
+     "attrib": "— Outlook Business",
+     "highlight": "by taxpayers or by users",
+     "highlight_mark": "who pays"
+    },
+    {
+     "type": "share_cols",
+     "at": "There has been some progress",
+     "headline": "Smaller apps are slowly gaining ground",
+     "subtitle": "Share of UPI payments (% of volume)",
+     "source": "Source: NPCI app-wise UPI statistics",
+     "cols": [
+      {
+       "label": "Oct 2024",
+       "segs": [
+        [
+         85,
+         "saffron",
+         "PhonePe + GPay"
+        ],
+        [
+         15,
+         "navy",
+         "Others"
+        ]
+       ],
+       "top": "85%+",
+       "mark": "eighty-five"
+      },
+      {
+       "label": "Oct 2026",
+       "segs": [
+        [
+         77,
+         "saffron",
+         "PhonePe + GPay"
+        ],
+        [
+         23,
+         "navy",
+         "Others"
+        ]
+       ],
+       "top": "77%",
+       "mark": "seventy-seven percent in"
+      }
+     ],
+     "cap": 30,
+     "cap_mark": "But seventy-seven"
+    },
+    {
+     "type": "fact_card",
+     "at": "And right now",
+     "context": "What Business Standard reports",
+     "lines": [
+      "NPCI is weighing another extension,",
+      "likely shorter than the last two"
+     ],
+     "attrib": "— Business Standard",
+     "highlight": "another extension",
+     "highlight_mark": "yet another"
+    },
+    {
+     "type": "broll",
+     "at": "Which is a problem",
+     "queries": [
+      "stock market screen",
+      "stock exchange trading screen",
+      "financial charts screen"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ch4",
+   "narration": "Phone-pay wants to list on the Indian stock market between January and March twenty twenty-seven, at a valuation of twelve to fifteen billion dollars. That's roughly one point two to one point five lakh krore rupees. Here's what investors will see when they open the books. In the year to March twenty twenty-six, Phone-pay earned seven thousand nine hundred and twenty krore rupees... and lost two thousand seven hundred and ninety-two krore. Part of that loss was one-off: shutting down its shopping app Pincode, and writing down an old acquisition. Strip those out, and the company says the operating loss was about one thousand three hundred and seventy-seven krore. Still a loss. So a fair question: how is that worth up to one point five lakh krore? That's fifteen to nineteen times last year's revenue. The answer is that investors aren't buying a payments app. They're buying the people inside it. U-P-I payments make little money. But someone who pays through your app every day is someone you can offer a loan to, or insurance, or a trading account. That's where the margins are. And Phone-pay is moving that way fast. In twenty twenty-two, twenty-three, financial services were less than one percent of its revenue. By the first half of twenty twenty-five, twenty-six, they were about eleven and a half percent. Its merchant business is growing too: sound boxes, card machines and merchant services earned one thousand and thirty-eight krore rupees in just the first half of twenty twenty-five, twenty-six. Now here is the twist. Look at Paytm. Paytm has a much smaller share of U-P-I. Yet in twenty twenty-five, twenty-six, it earned more revenue than Phone-pay, eight thousand four hundred and thirty-seven krore rupees, and made a profit of five hundred and fifty-two krore. Nearly a third of Paytm's revenue now comes from selling financial products. So market share is not the same as money. Phone-pay has the users. Paytm, so far, has shown how to earn from them. Which brings us back to thirty-first December. Phone-pay's chief executive, Sameer Nigam, has said the uncertainty over the market-share cap was one of the things holding the company back from going public. A company whose entire story is, we'll earn from our huge user base, cannot easily list while a rule might stop it from adding users. And this I-P-O doesn't raise new money for Phone-pay. The one point two to one point five billion dollars on offer comes from existing shareholders, such as Walmart, selling part of their stake. The price they get depends heavily on what N-P-C-I decides about the cap.",
+   "lead_in": 1.4,
+   "tail": 0.6,
+   "shots": [
+    {
+     "type": "chapter",
+     "at": "Phone-pay wants to list",
+     "n": 4,
+     "title": "The $15 billion question",
+     "subtitle": "How a loss-making app gets a huge price tag",
+     "progress": [
+      "Who pays",
+      "The duopoly",
+      "The rule",
+      "$15 billion",
+      "What changes"
+     ]
+    },
+    {
+     "type": "fact_card",
+     "at": "That's roughly",
+     "context": "What Reuters reported about PhonePe's stock-market listing",
+     "lines": [
+      "PhonePe targets a $12–15 bn valuation,",
+      "listing between January and March 2027"
+     ],
+     "attrib": "— Reuters",
+     "reported": "Reported by Scommerce",
+     "highlight": "$12–15 bn valuation",
+     "highlight_mark": "That's roughly",
+     "stat": "≈ ₹1.2–1.5 lakh crore",
+     "stat_color": "navy",
+     "stat_mark": "one point two"
+    },
+    {
+     "type": "stats",
+     "at": "Here's what investors",
+     "headline": "PhonePe's revenue grew, but its loss grew faster",
+     "subtitle": "PhonePe results, FY 2025-26 (₹ crore, change vs FY 2024-25)",
+     "source": "Source: RoC filings via Inc42",
+     "items": [
+      {
+       "v": "₹7,920 cr",
+       "label": "Revenue",
+       "sub": "+11%",
+       "color": "saffron",
+       "mark": "seven thousand nine hundred"
+      },
+      {
+       "v": "₹2,792 cr",
+       "label": "Net loss",
+       "sub": "+62%",
+       "sub_color": "red",
+       "color": "red",
+       "mark": "and lost"
+      }
+     ],
+     "footnote": "Without one-offs (Pincode shutdown, a write-down), the company puts its operating loss at about ₹1,377 cr",
+     "footnote_mark": "Strip those out"
+    },
+    {
+     "type": "text",
+     "at": "Still a loss",
+     "lines": [
+      {
+       "t": "Valued at",
+       "size": "m",
+       "color": "grey"
+      },
+      {
+       "t": "15–19×",
+       "size": "xl",
+       "color": "saffron",
+       "mark": "That's fifteen"
+      },
+      {
+       "t": "last year's revenue",
+       "size": "m",
+       "mark": "That's fifteen"
+      }
+     ],
+     "bg": "paper"
+    },
+    {
+     "type": "funnel",
+     "at": "The answer is",
+     "headline": "Investors are buying the users, not the payments",
+     "subtitle": "PhonePe's path from payments to financial products",
+     "stages": [
+      {
+       "t": "Crores of users who trust PhonePe with payments",
+       "mark": "They're buying"
+      },
+      {
+       "t": "Loans",
+       "mark": "a loan to"
+      },
+      {
+       "t": "Insurance",
+       "mark": "or insurance"
+      },
+      {
+       "t": "Stock broking",
+       "mark": "a trading account"
+      },
+      {
+       "t": "Mutual funds",
+       "mark": "That's where the margins"
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "at": "And Phone-pay is moving",
+     "headline": "Financial services: from under 1% to 11.5% of revenue",
+     "subtitle": "Financial services share of PhonePe revenue (%)",
+     "source": "Source: Inc42",
+     "vmax": 12,
+     "bars": [
+      {
+       "value": 0.9,
+       "text": "<1%",
+       "label": "FY 2022-23",
+       "color": "navy",
+       "mark": "less than one percent"
+      },
+      {
+       "value": 11.55,
+       "text": "11.55%",
+       "label": "H1 FY 2025-26",
+       "mark": "eleven and a half"
+      }
+     ]
+    },
+    {
+     "type": "stats",
+     "at": "Its merchant business",
+     "headline": "PhonePe's merchant business is growing too",
+     "subtitle": "Revenue from sound boxes, card machines and merchant services, H1 FY 2025-26",
+     "source": "Source: Inc42",
+     "items": [
+      {
+       "v": "₹1,038 cr",
+       "label": "in six months",
+       "mark": "one thousand and thirty-eight"
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "at": "Now here is the twist",
+     "headline": "Paytm earns more from far fewer UPI users",
+     "subtitle": "PhonePe vs Paytm, FY 2025-26",
+     "source": "Sources: Outlook Business, CXO Digital Pulse",
+     "cols": [
+      "PhonePe",
+      "Paytm"
+     ],
+     "rows": [
+      {
+       "label": "UPI share",
+       "cells": [
+        "~45%",
+        "much smaller"
+       ],
+       "mark": "much smaller share"
+      },
+      {
+       "label": "Revenue",
+       "cells": [
+        "₹7,920 cr",
+        [
+         "₹8,437 cr",
+         "teal"
+        ]
+       ],
+       "mark": "eight thousand four hundred"
+      },
+      {
+       "label": "Result",
+       "cells": [
+        [
+         "₹2,792 cr loss",
+         "red"
+        ],
+        [
+         "₹552 cr profit",
+         "teal"
+        ]
+       ],
+       "mark": "made a profit"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": "So market share is not",
+     "lines": [
+      {
+       "t": "USERS ≠ MONEY",
+       "size": "xl",
+       "color": "saffron"
+      },
+      {
+       "t": "PhonePe has the users. Paytm has shown how to earn from them.",
+       "size": "s",
+       "mark": "Phone-pay has the users"
+      }
+     ],
+     "bg": "navy"
+    },
+    {
+     "type": "fact_card",
+     "at": "Which brings us back",
+     "context": "What PhonePe's CEO has said about the cap",
+     "lines": [
+      "Sameer Nigam: uncertainty over the",
+      "market-share cap held back the IPO"
+     ],
+     "attrib": "— Business Standard",
+     "highlight": "held back the IPO",
+     "highlight_mark": "holding the company back"
+    },
+    {
+     "type": "text",
+     "at": "And this I-P-O",
+     "lines": [
+      {
+       "t": "No new money for PhonePe",
+       "size": "l"
+      },
+      {
+       "t": "$1.2–1.5 bn of shares sold by existing owners, such as Walmart",
+       "size": "s",
+       "color": "grey",
+       "mark": "The one point two"
+      },
+      {
+       "t": "Their price depends on NPCI's cap decision",
+       "size": "m",
+       "hl": true,
+       "mark": "The price they get"
+      }
+     ],
+     "bg": "paper"
+    }
+   ]
+  },
+  {
+   "name": "ch5",
+   "narration": "So what actually happens on thirty-first December? There are three ways this can go. Scenario A: another extension. Based on current reports, this is the most likely. For you, nothing changes. The two giants keep growing, and the question comes back next year. Scenario B: the cap is enforced. Phone-pay and Google Pay might have to pause new sign-ups. If you already use them, you keep paying exactly as before. But a new user, say, your parents' first smartphone, might be pointed to Paytm, Bheem, or another app instead. Over time, that could finally spread the market out. Scenario C: the fee comes back. If the zero point four percent fee for large merchants returns, your chai, your vegetables and your transfers to friends stay free. But a big purchase at a large store, a fifty thousand rupee phone, for example, would cost the shop two hundred rupees in fees... and no purchase could ever cost it more than three hundred. Some shops will absorb it. Some may quietly add it to prices, or push you towards cash. And in all three scenarios, one thing stays true: someone is paying for U-P-I. The only question is... who. U-P-I is one of the most successful pieces of public infrastructure India has ever built. It took a country of cash and made it digital in under a decade. But free was never a business model. It was a choice: to have taxpayers, banks and investors carry the cost, so that everyone else could join. That choice built the system. Now India has to decide who carries it next. So here's my question for you. Should big merchants pay a small U-P-I fee, so that the system and its competition stay healthy? Yes or no? Tell me in the comments. This video is not investment advice. If you want to understand how India's money really moves, subscribe. And we'll be back on thirty-first December, whatever N-P-C-I decides.",
+   "lead_in": 1.4,
+   "tail": 10.0,
+   "shots": [
+    {
+     "type": "chapter",
+     "at": "So what actually happens",
+     "n": 5,
+     "title": "What happens to you?",
+     "subtitle": "Three ways 31 December can go",
+     "progress": [
+      "Who pays",
+      "The duopoly",
+      "The rule",
+      "$15 billion",
+      "What changes"
+     ]
+    },
+    {
+     "type": "scenarios",
+     "at": "Scenario A",
+     "headline": "Three ways 31 December can go",
+     "subtitle": "What each outcome means for you",
+     "source": "Based on reports in Business Standard and Inc42",
+     "cards": [
+      {
+       "letter": "A",
+       "title": "Another extension",
+       "body": "Nothing changes for you. The giants keep growing; the question returns next year.",
+       "tag": "Most likely",
+       "mark": "Scenario A"
+      },
+      {
+       "letter": "B",
+       "title": "Cap enforced",
+       "body": "PhonePe and Google Pay may pause new sign-ups. Existing users pay as before.",
+       "mark": "Scenario B"
+      },
+      {
+       "letter": "C",
+       "title": "Fee comes back",
+       "body": "0.4% on big merchant payments. Chai, vegetables and transfers stay free.",
+       "mark": "Scenario C"
+      }
+     ]
+    },
+    {
+     "type": "calc",
+     "at": "But a big purchase",
+     "headline": "A big purchase would cost the shop at most ₹300",
+     "subtitle": "Proposed fee: 0.4% on large-merchant payments above ₹2,000, capped at ₹300",
+     "source": "Source: NPCI proposal (2026)",
+     "lines": [
+      {
+       "calc": "₹50,000 × 0.4% =",
+       "result": "₹200",
+       "mark": "fifty thousand",
+       "delay": 1.6
+      },
+      {
+       "calc": "₹1,00,000 × 0.4% =",
+       "result": "₹400",
+       "strike": "₹300 cap",
+       "mark": "and no purchase",
+       "delay": 0.8
+      }
+     ]
+    },
+    {
+     "type": "broll",
+     "at": "Some shops will absorb",
+     "queries": [
+      "electronics store customer",
+      "mobile phone shop",
+      "shop billing counter"
+     ]
+    },
+    {
+     "type": "broll",
+     "at": "And in all three",
+     "queries": [
+      "indian bazaar evening crowd",
+      "night market crowd shopping",
+      "street market evening"
+     ]
+    },
+    {
+     "type": "broll",
+     "at": "U-P-I is one of",
+     "queries": [
+      "indian city street crowd",
+      "mumbai street traffic",
+      "delhi street people"
+     ]
+    },
+    {
+     "type": "text",
+     "at": "But free was never",
+     "lines": [
+      {
+       "t": "“FREE” ALWAYS",
+       "size": "xl"
+      },
+      {
+       "t": "HAS A PAYER",
+       "size": "xl",
+       "color": "saffron",
+       "mark": "It was a choice"
+      }
+     ],
+     "bg": "navy"
+    },
+    {
+     "type": "text",
+     "at": "So here's my question",
+     "lines": [
+      {
+       "t": "Should big merchants pay a small UPI fee?",
+       "size": "m"
+      },
+      {
+       "t": "YES or NO?",
+       "size": "xl",
+       "color": "saffron",
+       "mark": "Yes or no"
+      },
+      {
+       "t": "Tell me in the comments",
+       "size": "m",
+       "hl": true,
+       "mark": "Tell me in"
+      }
+     ],
+     "bg": "paper"
+    },
+    {
+     "type": "end",
+     "at": "This video is not",
+     "subscribe_mark": "subscribe"
+    }
+   ]
+  }
+ ]
+}
