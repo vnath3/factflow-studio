@@ -10,7 +10,7 @@ longform/
   LESSONS.md         one line per problem found; read before Step 2
   build.py           the whole pipeline (voice, stock footage, graphics, assembly)
   requirements.txt
-  voice.json         narrator voice (ElevenLabs) and settings
+  voice.json         narrator voices (ElevenLabs): default + roster; a config picks one with "voice"
   soundkit.py        builds the shared sound kit in assets/sound/ (kit.json manifest)
   style/             approved look: style.json + 3 reference frames
   scripts/<slug>.md  the written script (from the cloud chat)
@@ -95,6 +95,15 @@ Commit `configs/<slug>.json` and any `LESSONS.md` line. Never commit `.env` or `
 ## Changing an approved video
 - Wording change in one section → delete that section's `voice.mp3` + `alignment.json`, rebuild with `--reuse-voice --reuse-render` (only that section is re-voiced; it costs that section's characters).
 - Visual change only → edit the shot, rebuild with `--reuse-voice` (free). Delete the shot's clip in `out/<slug>/NN_<section>/shots/` or drop `--reuse-render`.
+
+## Voices
+`voice.json` lists the narrators; a config picks one with `"voice": "<key>"` (default: `gaurav`).
+| Key | Voice | Use |
+|---|---|---|
+| `gaurav` | Gaurav (Voice Library) | default narrator, calm professional Indian English |
+| `rudra` | Rudra (Voice Library) | storytelling, suspense, whispers (audio tags like `[whispers]` need `tts_model: eleven_v3`) |
+| `tutor_in` | Tutor IN (Voice Design) | used for UPI Was Never Free |
+Changing a video's voice re-voices it on the next build (costs its characters); `--reuse-voice` only reuses audio made with the same voice.
 
 ## Sound kit (made once, reused by every video)
 `assets/sound/kit.json` lists every sound with file, source URL, licence, duration, BPM (rough estimate) and, for beds, `content_id`
