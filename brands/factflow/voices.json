@@ -1,0 +1,8 @@
+{
+ "_note": "Shortlisted ElevenLabs voices across FactFlow channels. Voice IDs are not secrets.",
+ "voices": [
+  {"id": "WX1FfGgFI6zq0VFtqCPu", "name": "Tutor IN - Long-form Narrator (our Voice Design)", "use": "longform explainer (current brand voice candidate)", "status": "active"},
+  {"id": "tTZ0TVc9Q1bbWngiduLK", "name": "Rudra", "category": "Narration", "style": "deep, measured, suspense storyteller; good with whispers", "use": "pure storytelling, e.g. Chronicle legends, cold opens, mystery segments", "link": "https://elevenlabs.io/voices/tTZ0TVc9Q1bbWngiduLK", "status": "shortlisted 2026-12-08"}
+ ],
+ "to_test_for_longform": ["Vishesh (Teacher, student friendly)", "Suyash (Calm professional explainer)", "Naresh (The Education Narrator)"]
+}
